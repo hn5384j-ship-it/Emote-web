@@ -1,0 +1,16 @@
+{
+  "info_api": "https://nirob-x-info.vercel.app/info?uid={uid}",
+  "emote_api": "https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/{id}.png",
+  "emote_catalog_api": "",
+  "join_method": "both",
+  "join_wait": 1.6,
+  "emote_delay": 0.25,
+  "emote_variants": true,
+  "default_repeats": 2,
+  "max_concurrent_logins": 4,
+  "auto_online": true,
+  "rotate_minutes": 90,
+  "session_idle_seconds": 0,
+  "host": "127.0.0.1",
+  "port": 8787
+}

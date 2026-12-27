@@ -1,0 +1,12 @@
+aiohttp
+httpx
+requests
+protobuf
+protobuf-decoder
+pycryptodome
+PyJWT
+urllib3
+cfonts
+google-play-scraper
+pytz
+psutil

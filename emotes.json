@@ -1,0 +1,4817 @@
+{
+ "0": {
+  "id": "909042007",
+  "name": "100 gloo sculpture",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042007",
+  "num": "0"
+ },
+ "1": {
+  "id": "909000063",
+  "name": "ak max",
+  "category": "Evo",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000063",
+  "num": "1"
+ },
+ "2": {
+  "id": "909000068",
+  "name": "scar max",
+  "category": "Evo",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000068",
+  "num": "2"
+ },
+ "3": {
+  "id": "909000075",
+  "name": "cobra rising",
+  "category": "Evo",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000075",
+  "num": "3"
+ },
+ "4": {
+  "id": "909040010",
+  "name": "new m40 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040010",
+  "num": "4"
+ },
+ "5": {
+  "id": "909000081",
+  "name": "m10 max",
+  "category": "Evo",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000081",
+  "num": "5"
+ },
+ "6": {
+  "id": "909039011",
+  "name": "new m10 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039011",
+  "num": "6"
+ },
+ "7": {
+  "id": "909000085",
+  "name": "xm8 max",
+  "category": "Evo",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000085",
+  "num": "7"
+ },
+ "8": {
+  "id": "909000090",
+  "name": "famasa max",
+  "category": "Evo",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000090",
+  "num": "8"
+ },
+ "9": {
+  "id": "909000098",
+  "name": "ump max",
+  "category": "Evo",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000098",
+  "num": "9"
+ },
+ "10": {
+  "id": "909035007",
+  "name": "shotgun max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035007",
+  "num": "10"
+ },
+ "11": {
+  "id": "909037011",
+  "name": "fist max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037011",
+  "num": "11"
+ },
+ "12": {
+  "id": "909041005",
+  "name": "groza max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041005",
+  "num": "12"
+ },
+ "13": {
+  "id": "909050065",
+  "name": "fireborn",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909050065",
+  "num": "13"
+ },
+ "14": {
+  "id": "909038010",
+  "name": "thompson max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038010",
+  "num": "14"
+ },
+ "15": {
+  "id": "909038012",
+  "name": "g18 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038012",
+  "num": "15"
+ },
+ "16": {
+  "id": "909045001",
+  "name": "parafal max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045001",
+  "num": "16"
+ },
+ "17": {
+  "id": "909049010",
+  "name": "p90 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049010",
+  "num": "17"
+ },
+ "18": {
+  "id": "909051003",
+  "name": "m60 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909051003",
+  "num": "18"
+ },
+ "19": {
+  "id": "909035012",
+  "name": "an94 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035012",
+  "num": "19"
+ },
+ "20": {
+  "id": "909042008",
+  "name": "wd picker max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042008",
+  "num": "20"
+ },
+ "21": {
+  "id": "909000020",
+  "name": "Devil's Move",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000020",
+  "num": "21"
+ },
+ "22": {
+  "id": "909000023",
+  "name": "Wiggle Walk",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000023",
+  "num": "22"
+ },
+ "23": {
+  "id": "909000012",
+  "name": "Push-up",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000012",
+  "num": "23"
+ },
+ "24": {
+  "id": "909000015",
+  "name": "Dragon Fist",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000015",
+  "num": "24"
+ },
+ "25": {
+  "id": "909000011",
+  "name": "Mummy Dance",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000011",
+  "num": "25"
+ },
+ "26": {
+  "id": "909000006",
+  "name": "Chicken",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000006",
+  "num": "26"
+ },
+ "27": {
+  "id": "909000008",
+  "name": "Shoot Dance",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000008",
+  "num": "27"
+ },
+ "28": {
+  "id": "909000017",
+  "name": "Jaguar Dance",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000017",
+  "num": "28"
+ },
+ "29": {
+  "id": "909000027",
+  "name": "Glorious Spin",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000027",
+  "num": "29"
+ },
+ "30": {
+  "id": "909000005",
+  "name": "Dab",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000005",
+  "num": "30"
+ },
+ "31": {
+  "id": "909000021",
+  "name": "Furious Slam",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000021",
+  "num": "31"
+ },
+ "32": {
+  "id": "909000002",
+  "name": "lol",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000002",
+  "num": "32"
+ },
+ "33": {
+  "id": "909000040",
+  "name": "Break Dance",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000040",
+  "num": "33"
+ },
+ "34": {
+  "id": "909000024",
+  "name": "Battle Dance",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000024",
+  "num": "34"
+ },
+ "35": {
+  "id": "909000025",
+  "name": "High Five",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000025",
+  "num": "35"
+ },
+ "36": {
+  "id": "909051012",
+  "name": "bow",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051012",
+  "num": "36"
+ },
+ "37": {
+  "id": "909051006",
+  "name": "emote_37",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051006",
+  "num": "37"
+ },
+ "38": {
+  "id": "909051008",
+  "name": "emote_38",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051008",
+  "num": "38"
+ },
+ "39": {
+  "id": "909051010",
+  "name": "motorbike",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051010",
+  "num": "39"
+ },
+ "40": {
+  "id": "909051005",
+  "name": "emote_40",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051005",
+  "num": "40"
+ },
+ "41": {
+  "id": "909051004",
+  "name": "shower",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051004",
+  "num": "41"
+ },
+ "42": {
+  "id": "909000010",
+  "name": "flowers of love",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000010",
+  "num": "42"
+ },
+ "43": {
+  "id": "909000045",
+  "name": "i heart you",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000045",
+  "num": "43"
+ },
+ "44": {
+  "id": "909000048",
+  "name": "Why? Oh Why?",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000048",
+  "num": "44"
+ },
+ "45": {
+  "id": "909033004",
+  "name": "drop kick",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033004",
+  "num": "45"
+ },
+ "46": {
+  "id": "909039001",
+  "name": "festival celebration",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039001",
+  "num": "46"
+ },
+ "47": {
+  "id": "909039006",
+  "name": "earthly force",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039006",
+  "num": "47"
+ },
+ "48": {
+  "id": "909040008",
+  "name": "birth of justice",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040008",
+  "num": "48"
+ },
+ "49": {
+  "id": "909039013",
+  "name": "crimson tunes",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039013",
+  "num": "49"
+ },
+ "50": {
+  "id": "909041006",
+  "name": "dance puppet, dance!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041006",
+  "num": "50"
+ },
+ "51": {
+  "id": "909041015",
+  "name": "basudara dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041015",
+  "num": "51"
+ },
+ "52": {
+  "id": "909041003",
+  "name": "beast breathing fifth fang: crazy cutting",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041003",
+  "num": "52"
+ },
+ "53": {
+  "id": "909041001",
+  "name": "thunder breathing first form: thunder flash",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041001",
+  "num": "53"
+ },
+ "54": {
+  "id": "909041002",
+  "name": "water breathing sixth form: whirlpool",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041002",
+  "num": "54"
+ },
+ "55": {
+  "id": "909043009",
+  "name": "speed summon",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043009",
+  "num": "55"
+ },
+ "56": {
+  "id": "909044012",
+  "name": "zombified",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044012",
+  "num": "56"
+ },
+ "57": {
+  "id": "909045011",
+  "name": "little foxy run",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045011",
+  "num": "57"
+ },
+ "58": {
+  "id": "909045016",
+  "name": "naatu naatu",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045016",
+  "num": "58"
+ },
+ "59": {
+  "id": "909045017",
+  "name": "champion's walk",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045017",
+  "num": "59"
+ },
+ "60": {
+  "id": "909049012",
+  "name": "open fire",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049012",
+  "num": "60"
+ },
+ "61": {
+  "id": "909045010",
+  "name": "a flower salute",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045010",
+  "num": "61"
+ },
+ "62": {
+  "id": "909046009",
+  "name": "magma quake",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046009",
+  "num": "62"
+ },
+ "63": {
+  "id": "909048017",
+  "name": "throw-in",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048017",
+  "num": "63"
+ },
+ "64": {
+  "id": "909048008",
+  "name": "targetpractice",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048008",
+  "num": "64"
+ },
+ "65": {
+  "id": "909047007",
+  "name": "love me, love me not",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047007",
+  "num": "65"
+ },
+ "66": {
+  "id": "909047003",
+  "name": "thousandyears",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909047003",
+  "num": "66"
+ },
+ "67": {
+  "id": "909047012",
+  "name": "jkt48 no.1",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047012",
+  "num": "67"
+ },
+ "68": {
+  "id": "909047010",
+  "name": "matchcountdown",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047010",
+  "num": "68"
+ },
+ "69": {
+  "id": "909047006",
+  "name": "acceptance speech",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047006",
+  "num": "69"
+ },
+ "70": {
+  "id": "909047004",
+  "name": "flutter dash",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047004",
+  "num": "70"
+ },
+ "71": {
+  "id": "909047001",
+  "name": "i won't bow down",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047001",
+  "num": "71"
+ },
+ "72": {
+  "id": "909051001",
+  "name": "angelic",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051001",
+  "num": "72"
+ },
+ "73": {
+  "id": "909050014",
+  "name": "mapread",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050014",
+  "num": "73"
+ },
+ "74": {
+  "id": "909033006",
+  "name": "booyah sparks",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033006",
+  "num": "74"
+ },
+ "75": {
+  "id": "909042012",
+  "name": "lamborghini ride",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042012",
+  "num": "75"
+ },
+ "76": {
+  "id": "909039012",
+  "name": "fire beast tamer",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039012",
+  "num": "76"
+ },
+ "77": {
+  "id": "909042001",
+  "name": "stir-fry frostfire",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042001",
+  "num": "77"
+ },
+ "78": {
+  "id": "909051016",
+  "name": "emote_78",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051016",
+  "num": "78"
+ },
+ "79": {
+  "id": "909050030",
+  "name": "emote_79",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909050030",
+  "num": "79"
+ },
+ "80": {
+  "id": "909050029",
+  "name": "emote_80",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909050029",
+  "num": "80"
+ },
+ "81": {
+  "id": "909050015",
+  "name": "tomato",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050015",
+  "num": "81"
+ },
+ "82": {
+  "id": "909049001",
+  "name": "nailoong time!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049001",
+  "num": "82"
+ },
+ "83": {
+  "id": "909049004",
+  "name": "slapandtwist",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049004",
+  "num": "83"
+ },
+ "84": {
+  "id": "909050004",
+  "name": "foreheadpoke",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050004",
+  "num": "84"
+ },
+ "85": {
+  "id": "909049002",
+  "name": "hand raise",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049002",
+  "num": "85"
+ },
+ "86": {
+  "id": "909045015",
+  "name": "floating meditation",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045015",
+  "num": "86"
+ },
+ "87": {
+  "id": "909039004",
+  "name": "scorpion friend",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039004",
+  "num": "87"
+ },
+ "88": {
+  "id": "909041013",
+  "name": "cs-ranked grandmaster emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041013",
+  "num": "88"
+ },
+ "89": {
+  "id": "909036004",
+  "name": "graffiti cameraman",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036004",
+  "num": "89"
+ },
+ "90": {
+  "id": "909000014",
+  "name": "ffwc throne",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000014",
+  "num": "90"
+ },
+ "91": {
+  "id": "909000034",
+  "name": "pirate's flag",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000034",
+  "num": "91"
+ },
+ "92": {
+  "id": "909000128",
+  "name": "ruler's flag",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000128",
+  "num": "92"
+ },
+ "93": {
+  "id": "909000087",
+  "name": "champion grab",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000087",
+  "num": "93"
+ },
+ "94": {
+  "id": "909000141",
+  "name": "leap of fail",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000141",
+  "num": "94"
+ },
+ "95": {
+  "id": "909033005",
+  "name": "sit down!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033005",
+  "num": "95"
+ },
+ "96": {
+  "id": "909037001",
+  "name": "reindeer float",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037001",
+  "num": "96"
+ },
+ "97": {
+  "id": "909046014",
+  "name": "beat drop",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046014",
+  "num": "97"
+ },
+ "98": {
+  "id": "909041009",
+  "name": "feel the electricity",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041009",
+  "num": "98"
+ },
+ "99": {
+  "id": "909000002",
+  "name": "lol",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000002",
+  "num": "99"
+ },
+ "100": {
+  "id": "909000001",
+  "name": "Hello!",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000001",
+  "num": "100"
+ },
+ "101": {
+  "id": "909000003",
+  "name": "provoke",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000003",
+  "num": "101"
+ },
+ "102": {
+  "id": "909000004",
+  "name": "Applause",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000004",
+  "num": "102"
+ },
+ "103": {
+  "id": "909000007",
+  "name": "Arm Wave",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000007",
+  "num": "103"
+ },
+ "104": {
+  "id": "909000009",
+  "name": "Baby Shark",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000009",
+  "num": "104"
+ },
+ "105": {
+  "id": "909000013",
+  "name": "Shuffling",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000013",
+  "num": "105"
+ },
+ "106": {
+  "id": "909000016",
+  "name": "Dangerous Game",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000016",
+  "num": "106"
+ },
+ "107": {
+  "id": "909000018",
+  "name": "Threaten",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000018",
+  "num": "107"
+ },
+ "108": {
+  "id": "909000019",
+  "name": "Shake With Me",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000019",
+  "num": "108"
+ },
+ "109": {
+  "id": "909000021",
+  "name": "Furious Slam",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000021",
+  "num": "109"
+ },
+ "110": {
+  "id": "909000022",
+  "name": "Moon Flip",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000022",
+  "num": "110"
+ },
+ "111": {
+  "id": "909000023",
+  "name": "Wiggle Walk",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000023",
+  "num": "111"
+ },
+ "112": {
+  "id": "909000024",
+  "name": "Battle Dance",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000024",
+  "num": "112"
+ },
+ "113": {
+  "id": "909000025",
+  "name": "High Five",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000025",
+  "num": "113"
+ },
+ "114": {
+  "id": "909000026",
+  "name": "Shake It Up",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000026",
+  "num": "114"
+ },
+ "115": {
+  "id": "909000028",
+  "name": "Crane Kick",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000028",
+  "num": "115"
+ },
+ "116": {
+  "id": "909000031",
+  "name": "Jig Dance",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000031",
+  "num": "116"
+ },
+ "117": {
+  "id": "909000032",
+  "name": "selfie",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000032",
+  "num": "117"
+ },
+ "118": {
+  "id": "909000033",
+  "name": "Soul Shaking",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000033",
+  "num": "118"
+ },
+ "119": {
+  "id": "909000035",
+  "name": "healingdance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909000035",
+  "num": "119"
+ },
+ "120": {
+  "id": "909000037",
+  "name": "Death Glare",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000037",
+  "num": "120"
+ },
+ "121": {
+  "id": "909000038",
+  "name": "power of money",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000038",
+  "num": "121"
+ },
+ "122": {
+  "id": "909000039",
+  "name": "eat my dust",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000039",
+  "num": "122"
+ },
+ "123": {
+  "id": "909000040",
+  "name": "Break Dance",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000040",
+  "num": "123"
+ },
+ "124": {
+  "id": "909000041",
+  "name": "kongfu",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000041",
+  "num": "124"
+ },
+ "125": {
+  "id": "909000042",
+  "name": "Bon Appetit",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000042",
+  "num": "125"
+ },
+ "126": {
+  "id": "909000043",
+  "name": "Aim, Fire!",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000043",
+  "num": "126"
+ },
+ "127": {
+  "id": "909000044",
+  "name": "The Swan",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000044",
+  "num": "127"
+ },
+ "128": {
+  "id": "909000046",
+  "name": "tea time",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000046",
+  "num": "128"
+ },
+ "129": {
+  "id": "909000047",
+  "name": "Bring It On!",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000047",
+  "num": "129"
+ },
+ "130": {
+  "id": "909000049",
+  "name": "Fancy Hands",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000049",
+  "num": "130"
+ },
+ "131": {
+  "id": "909000051",
+  "name": "Shimmy",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000051",
+  "num": "131"
+ },
+ "132": {
+  "id": "909000052",
+  "name": "doggie",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000052",
+  "num": "132"
+ },
+ "133": {
+  "id": "909000053",
+  "name": "Challenge On!",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000053",
+  "num": "133"
+ },
+ "134": {
+  "id": "909000054",
+  "name": "Lasso",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000054",
+  "num": "134"
+ },
+ "135": {
+  "id": "909000056",
+  "name": "make it rain",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000056",
+  "num": "135"
+ },
+ "136": {
+  "id": "909000057",
+  "name": "dust off",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000057",
+  "num": "136"
+ },
+ "137": {
+  "id": "909000058",
+  "name": "captain booyah",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000058",
+  "num": "137"
+ },
+ "138": {
+  "id": "909000059",
+  "name": "Let's Go!",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000059",
+  "num": "138"
+ },
+ "139": {
+  "id": "909000060",
+  "name": "booyah!",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000060",
+  "num": "139"
+ },
+ "140": {
+  "id": "909000061",
+  "name": "bhangra",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000061",
+  "num": "140"
+ },
+ "141": {
+  "id": "909000062",
+  "name": "piece of cake",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000062",
+  "num": "141"
+ },
+ "142": {
+  "id": "909000065",
+  "name": "the victor",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000065",
+  "num": "142"
+ },
+ "143": {
+  "id": "909000066",
+  "name": "sii!",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000066",
+  "num": "143"
+ },
+ "144": {
+  "id": "909000069",
+  "name": "top scorer",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000069",
+  "num": "144"
+ },
+ "145": {
+  "id": "909000070",
+  "name": "triple kicks",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000070",
+  "num": "145"
+ },
+ "146": {
+  "id": "909000071",
+  "name": "cobra dance",
+  "category": "Hot",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000071",
+  "num": "146"
+ },
+ "147": {
+  "id": "909000072",
+  "name": "predator pulse",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000072",
+  "num": "147"
+ },
+ "148": {
+  "id": "909000073",
+  "name": "ground punch",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000073",
+  "num": "148"
+ },
+ "149": {
+  "id": "909000074",
+  "name": "the biker",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000074",
+  "num": "149"
+ },
+ "150": {
+  "id": "909000076",
+  "name": "one-finger pushup",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000076",
+  "num": "150"
+ },
+ "151": {
+  "id": "909000077",
+  "name": "stage time",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000077",
+  "num": "151"
+ },
+ "152": {
+  "id": "909000078",
+  "name": "booyah! balloon",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000078",
+  "num": "152"
+ },
+ "153": {
+  "id": "909000079",
+  "name": "more practice",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000079",
+  "num": "153"
+ },
+ "154": {
+  "id": "909000080",
+  "name": "ffws 2021",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000080",
+  "num": "154"
+ },
+ "155": {
+  "id": "909000082",
+  "name": "Good Game",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000082",
+  "num": "155"
+ },
+ "156": {
+  "id": "909000083",
+  "name": "The Wall",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000083",
+  "num": "156"
+ },
+ "157": {
+  "id": "909000084",
+  "name": "Fearless Warrior",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000084",
+  "num": "157"
+ },
+ "158": {
+  "id": "909000086",
+  "name": "mythos four",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000086",
+  "num": "158"
+ },
+ "159": {
+  "id": "909000126",
+  "name": "Sapphire Wave",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000126",
+  "num": "159"
+ },
+ "160": {
+  "id": "909000127",
+  "name": "Topaz Thunder",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000127",
+  "num": "160"
+ },
+ "161": {
+  "id": "909000129",
+  "name": "money throw",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000129",
+  "num": "161"
+ },
+ "162": {
+  "id": "909000130",
+  "name": "endless bullets",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000130",
+  "num": "162"
+ },
+ "163": {
+  "id": "909000131",
+  "name": "Gold Rush",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000131",
+  "num": "163"
+ },
+ "164": {
+  "id": "909000132",
+  "name": "Silver Streak",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000132",
+  "num": "164"
+ },
+ "165": {
+  "id": "909000133",
+  "name": "fire slam",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000133",
+  "num": "165"
+ },
+ "166": {
+  "id": "909000134",
+  "name": "heartbroken",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000134",
+  "num": "166"
+ },
+ "167": {
+  "id": "909000135",
+  "name": "rock paper scissors",
+  "category": "Hot",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000135",
+  "num": "167"
+ },
+ "168": {
+  "id": "909000136",
+  "name": "shattered reality",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000136",
+  "num": "168"
+ },
+ "169": {
+  "id": "909000137",
+  "name": "halo of music",
+  "category": "Hot",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000137",
+  "num": "169"
+ },
+ "170": {
+  "id": "909000138",
+  "name": "burnt bbq",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000138",
+  "num": "170"
+ },
+ "171": {
+  "id": "909000139",
+  "name": "switching steps",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000139",
+  "num": "171"
+ },
+ "172": {
+  "id": "909000140",
+  "name": "creed slay",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000140",
+  "num": "172"
+ },
+ "173": {
+  "id": "909000143",
+  "name": "Pixel Perfect",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000143",
+  "num": "173"
+ },
+ "174": {
+  "id": "909000144",
+  "name": "kungfu tigers",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000144",
+  "num": "174"
+ },
+ "175": {
+  "id": "909000145",
+  "name": "possessed warrior",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000145",
+  "num": "175"
+ },
+ "176": {
+  "id": "909000150",
+  "name": "System Shock",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000150",
+  "num": "176"
+ },
+ "177": {
+  "id": "909033003",
+  "name": "comeanddance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033003",
+  "num": "177"
+ },
+ "178": {
+  "id": "909033007",
+  "name": "the ffws dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033007",
+  "num": "178"
+ },
+ "179": {
+  "id": "909033008",
+  "name": "easy peasy",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033008",
+  "num": "179"
+ },
+ "180": {
+  "id": "909033009",
+  "name": "winner throw",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033009",
+  "num": "180"
+ },
+ "181": {
+  "id": "909033010",
+  "name": "weight of victory",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033010",
+  "num": "181"
+ },
+ "182": {
+  "id": "909034001",
+  "name": "chronicle of the sword",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034001",
+  "num": "182"
+ },
+ "183": {
+  "id": "909034002",
+  "name": "the collapse",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034002",
+  "num": "183"
+ },
+ "184": {
+  "id": "909034003",
+  "name": "flaming groove",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034003",
+  "num": "184"
+ },
+ "185": {
+  "id": "909034004",
+  "name": "energetic",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034004",
+  "num": "185"
+ },
+ "186": {
+  "id": "909034005",
+  "name": "ridicule",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034005",
+  "num": "186"
+ },
+ "187": {
+  "id": "909034007",
+  "name": "great conductor",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034007",
+  "num": "187"
+ },
+ "188": {
+  "id": "909034008",
+  "name": "fake death",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034008",
+  "num": "188"
+ },
+ "189": {
+  "id": "909034009",
+  "name": "twerk",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034009",
+  "num": "189"
+ },
+ "190": {
+  "id": "909034010",
+  "name": "br-ranked heroic emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034010",
+  "num": "190"
+ },
+ "191": {
+  "id": "909034011",
+  "name": "br-ranked master emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034011",
+  "num": "191"
+ },
+ "192": {
+  "id": "909034012",
+  "name": "cs-ranked heroic emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034012",
+  "num": "192"
+ },
+ "193": {
+  "id": "909034013",
+  "name": "cs-ranked master emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034013",
+  "num": "193"
+ },
+ "194": {
+  "id": "909034014",
+  "name": "yes, i do",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034014",
+  "num": "194"
+ },
+ "195": {
+  "id": "909035001",
+  "name": "free money!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035001",
+  "num": "195"
+ },
+ "196": {
+  "id": "909035005",
+  "name": "victorious eagle",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035005",
+  "num": "196"
+ },
+ "197": {
+  "id": "909035006",
+  "name": "flying saucer",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035006",
+  "num": "197"
+ },
+ "198": {
+  "id": "909035008",
+  "name": "bobble dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035008",
+  "num": "198"
+ },
+ "199": {
+  "id": "909035009",
+  "name": "weight training",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035009",
+  "num": "199"
+ },
+ "200": {
+  "id": "909035010",
+  "name": "beautiful love",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035010",
+  "num": "200"
+ },
+ "201": {
+  "id": "909035011",
+  "name": "groove moves",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035011",
+  "num": "201"
+ },
+ "202": {
+  "id": "909035013",
+  "name": "louder please",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035013",
+  "num": "202"
+ },
+ "203": {
+  "id": "909035014",
+  "name": "ninja stand",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035014",
+  "num": "203"
+ },
+ "204": {
+  "id": "909035015",
+  "name": "creator in action",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909035015",
+  "num": "204"
+ },
+ "205": {
+  "id": "909036001",
+  "name": "ghost float",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036001",
+  "num": "205"
+ },
+ "206": {
+  "id": "909036002",
+  "name": "shiba surf",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036002",
+  "num": "206"
+ },
+ "207": {
+  "id": "909036003",
+  "name": "waiter walk",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036003",
+  "num": "207"
+ },
+ "208": {
+  "id": "909036005",
+  "name": "agile boxer",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036005",
+  "num": "208"
+ },
+ "209": {
+  "id": "909036006",
+  "name": "sunbathing",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036006",
+  "num": "209"
+ },
+ "210": {
+  "id": "909036008",
+  "name": "skateboard swag",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036008",
+  "num": "210"
+ },
+ "211": {
+  "id": "909036009",
+  "name": "phantom tamer",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036009",
+  "num": "211"
+ },
+ "212": {
+  "id": "909036010",
+  "name": "the signal",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036010",
+  "num": "212"
+ },
+ "213": {
+  "id": "909036011",
+  "name": "eternal descent",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036011",
+  "num": "213"
+ },
+ "214": {
+  "id": "909036012",
+  "name": "swaggy dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036012",
+  "num": "214"
+ },
+ "215": {
+  "id": "909036014",
+  "name": "admire",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909036014",
+  "num": "215"
+ },
+ "216": {
+  "id": "909037002",
+  "name": "bamboo dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037002",
+  "num": "216"
+ },
+ "217": {
+  "id": "909037003",
+  "name": "dance of constellation",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037003",
+  "num": "217"
+ },
+ "218": {
+  "id": "909037004",
+  "name": "trophy grab",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037004",
+  "num": "218"
+ },
+ "219": {
+  "id": "909037005",
+  "name": "starry hands",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037005",
+  "num": "219"
+ },
+ "220": {
+  "id": "909037006",
+  "name": "yum",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037006",
+  "num": "220"
+ },
+ "221": {
+  "id": "909037007",
+  "name": "happy dancing",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037007",
+  "num": "221"
+ },
+ "222": {
+  "id": "909037008",
+  "name": "juggle",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037008",
+  "num": "222"
+ },
+ "223": {
+  "id": "909037009",
+  "name": "neon sign",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037009",
+  "num": "223"
+ },
+ "224": {
+  "id": "909037010",
+  "name": "beast tease",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037010",
+  "num": "224"
+ },
+ "225": {
+  "id": "909037012",
+  "name": "clap dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909037012",
+  "num": "225"
+ },
+ "226": {
+  "id": "909038001",
+  "name": "the influencer",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038001",
+  "num": "226"
+ },
+ "227": {
+  "id": "909038003",
+  "name": "techno blast",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038003",
+  "num": "227"
+ },
+ "228": {
+  "id": "909038004",
+  "name": "be my valentine",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038004",
+  "num": "228"
+ },
+ "229": {
+  "id": "909038005",
+  "name": "angry walk",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038005",
+  "num": "229"
+ },
+ "230": {
+  "id": "909038009",
+  "name": "scorpio spin",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038009",
+  "num": "230"
+ },
+ "231": {
+  "id": "909038011",
+  "name": "shall we dance?",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038011",
+  "num": "231"
+ },
+ "232": {
+  "id": "909038013",
+  "name": "spin master",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038013",
+  "num": "232"
+ },
+ "233": {
+  "id": "909039002",
+  "name": "artistic musical dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039002",
+  "num": "233"
+ },
+ "234": {
+  "id": "909039003",
+  "name": "forward, backward",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039003",
+  "num": "234"
+ },
+ "235": {
+  "id": "909039007",
+  "name": "grenade magic",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039007",
+  "num": "235"
+ },
+ "236": {
+  "id": "909039008",
+  "name": "oh yeah!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039008",
+  "num": "236"
+ },
+ "237": {
+  "id": "909039009",
+  "name": "grace on wheels",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039009",
+  "num": "237"
+ },
+ "238": {
+  "id": "909039010",
+  "name": "flex",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039010",
+  "num": "238"
+ },
+ "239": {
+  "id": "909039014",
+  "name": "swaggy v-steps",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039014",
+  "num": "239"
+ },
+ "240": {
+  "id": "909040001",
+  "name": "the chromatic finish",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040001",
+  "num": "240"
+ },
+ "241": {
+  "id": "909040002",
+  "name": "smash the feather",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040002",
+  "num": "241"
+ },
+ "242": {
+  "id": "909040012",
+  "name": "6th anniversary celebration",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040012",
+  "num": "242"
+ },
+ "243": {
+  "id": "909040013",
+  "name": "wisdom swing",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040013",
+  "num": "243"
+ },
+ "244": {
+  "id": "909040014",
+  "name": "emote_244",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909040014",
+  "num": "244"
+ },
+ "245": {
+  "id": "909041004",
+  "name": "flying ink sword",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041004",
+  "num": "245"
+ },
+ "246": {
+  "id": "909041007",
+  "name": "high knees",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041007",
+  "num": "246"
+ },
+ "247": {
+  "id": "909041008",
+  "name": "bony fumes",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041008",
+  "num": "247"
+ },
+ "248": {
+  "id": "909041010",
+  "name": "whac-a-cotton",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041010",
+  "num": "248"
+ },
+ "249": {
+  "id": "909041011",
+  "name": "honorable mention emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041011",
+  "num": "249"
+ },
+ "250": {
+  "id": "909041012",
+  "name": "br-ranked grandmaster emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041012",
+  "num": "250"
+ },
+ "251": {
+  "id": "909041014",
+  "name": "monster clubbing",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909041014",
+  "num": "251"
+ },
+ "252": {
+  "id": "909042002",
+  "name": "money rain",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042002",
+  "num": "252"
+ },
+ "253": {
+  "id": "909042003",
+  "name": "frostfire's calling",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042003",
+  "num": "253"
+ },
+ "254": {
+  "id": "909042004",
+  "name": "stomping foot",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042004",
+  "num": "254"
+ },
+ "255": {
+  "id": "909042005",
+  "name": "this way",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042005",
+  "num": "255"
+ },
+ "256": {
+  "id": "909042006",
+  "name": "excellent service",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042006",
+  "num": "256"
+ },
+ "257": {
+  "id": "909042009",
+  "name": "celebration schuss",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042009",
+  "num": "257"
+ },
+ "258": {
+  "id": "909042011",
+  "name": "dawn voyage emote",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042011",
+  "num": "258"
+ },
+ "259": {
+  "id": "909042013",
+  "name": "hello! frostfire style",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042013",
+  "num": "259"
+ },
+ "260": {
+  "id": "909042016",
+  "name": "hand grooves",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042016",
+  "num": "260"
+ },
+ "261": {
+  "id": "909042017",
+  "name": "free fire toiletman",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042017",
+  "num": "261"
+ },
+ "262": {
+  "id": "909042018",
+  "name": "kemusan",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909042018",
+  "num": "262"
+ },
+ "263": {
+  "id": "909043001",
+  "name": "ribbit rider",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043001",
+  "num": "263"
+ },
+ "264": {
+  "id": "909043002",
+  "name": "inner self mastery",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043002",
+  "num": "264"
+ },
+ "265": {
+  "id": "909043003",
+  "name": "emperor's treasure machine",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043003",
+  "num": "265"
+ },
+ "266": {
+  "id": "909043004",
+  "name": "why so chaos?",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043004",
+  "num": "266"
+ },
+ "267": {
+  "id": "909043005",
+  "name": "huge feast",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043005",
+  "num": "267"
+ },
+ "268": {
+  "id": "909043006",
+  "name": "color burst",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043006",
+  "num": "268"
+ },
+ "269": {
+  "id": "909043007",
+  "name": "dragon swipe",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043007",
+  "num": "269"
+ },
+ "270": {
+  "id": "909043008",
+  "name": "samba",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909043008",
+  "num": "270"
+ },
+ "271": {
+  "id": "909043010",
+  "name": "whatamatch",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909043010",
+  "num": "271"
+ },
+ "272": {
+  "id": "909043013",
+  "name": "whatapair",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909043013",
+  "num": "272"
+ },
+ "273": {
+  "id": "909044001",
+  "name": "byte mounting",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044001",
+  "num": "273"
+ },
+ "274": {
+  "id": "909044002",
+  "name": "the unicyclist",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044002",
+  "num": "274"
+ },
+ "275": {
+  "id": "909044003",
+  "name": "basket rafting",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044003",
+  "num": "275"
+ },
+ "276": {
+  "id": "909044004",
+  "name": "happy lamb shouldering",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044004",
+  "num": "276"
+ },
+ "277": {
+  "id": "909044005",
+  "name": "paradox of enlightenment",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044005",
+  "num": "277"
+ },
+ "278": {
+  "id": "909044006",
+  "name": "harmonious paradox",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044006",
+  "num": "278"
+ },
+ "279": {
+  "id": "909044007",
+  "name": "raise your thumb!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044007",
+  "num": "279"
+ },
+ "280": {
+  "id": "909044008",
+  "name": "claphands",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044008",
+  "num": "280"
+ },
+ "281": {
+  "id": "909044009",
+  "name": "donedeal",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044009",
+  "num": "281"
+ },
+ "282": {
+  "id": "909044010",
+  "name": "starcatcher",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044010",
+  "num": "282"
+ },
+ "283": {
+  "id": "909044011",
+  "name": "paradoxwings",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044011",
+  "num": "283"
+ },
+ "284": {
+  "id": "909044016",
+  "name": "honk up!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044016",
+  "num": "284"
+ },
+ "285": {
+  "id": "909045001",
+  "name": "parafal max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045001",
+  "num": "285"
+ },
+ "286": {
+  "id": "909045002",
+  "name": "spring rocker",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045002",
+  "num": "286"
+ },
+ "287": {
+  "id": "909045003",
+  "name": "giddy up!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045003",
+  "num": "287"
+ },
+ "288": {
+  "id": "909045004",
+  "name": "the goosy dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045004",
+  "num": "288"
+ },
+ "289": {
+  "id": "909045005",
+  "name": "captain victor",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045005",
+  "num": "289"
+ },
+ "290": {
+  "id": "909045006",
+  "name": "youknowimgood",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045006",
+  "num": "290"
+ },
+ "291": {
+  "id": "909045007",
+  "name": "stepstep",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045007",
+  "num": "291"
+ },
+ "292": {
+  "id": "909045008",
+  "name": "superyay",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045008",
+  "num": "292"
+ },
+ "293": {
+  "id": "909045009",
+  "name": "moonwalk",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909045009",
+  "num": "293"
+ },
+ "294": {
+  "id": "909045012",
+  "name": "waggorsseesaw",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909045012",
+  "num": "294"
+ },
+ "295": {
+  "id": "909046001",
+  "name": "aura boarder",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046001",
+  "num": "295"
+ },
+ "296": {
+  "id": "909046002",
+  "name": "who's the booyah champ!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046002",
+  "num": "296"
+ },
+ "297": {
+  "id": "909046003",
+  "name": "controlled combustion",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046003",
+  "num": "297"
+ },
+ "298": {
+  "id": "909046004",
+  "name": "cheerstovictory",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909046004",
+  "num": "298"
+ },
+ "299": {
+  "id": "909046005",
+  "name": "shoeshining",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909046005",
+  "num": "299"
+ },
+ "300": {
+  "id": "909046006",
+  "name": "gunspinning",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046006",
+  "num": "300"
+ },
+ "301": {
+  "id": "909046007",
+  "name": "crowd pleaser",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046007",
+  "num": "301"
+ },
+ "302": {
+  "id": "909046008",
+  "name": "no sweat",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046008",
+  "num": "302"
+ },
+ "303": {
+  "id": "909046010",
+  "name": "max firepower",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046010",
+  "num": "303"
+ },
+ "304": {
+  "id": "909046011",
+  "name": "can't touch this",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046011",
+  "num": "304"
+ },
+ "305": {
+  "id": "909046012",
+  "name": "firestarter",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046012",
+  "num": "305"
+ },
+ "306": {
+  "id": "909047002",
+  "name": "aurora iridescence",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047002",
+  "num": "306"
+ },
+ "307": {
+  "id": "909047005",
+  "name": "slippery throne",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047005",
+  "num": "307"
+ },
+ "308": {
+  "id": "909047008",
+  "name": "scissor savvy",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047008",
+  "num": "308"
+ },
+ "309": {
+  "id": "909047009",
+  "name": "the thinker",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047009",
+  "num": "309"
+ },
+ "310": {
+  "id": "909047011",
+  "name": "hiptwists",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047011",
+  "num": "310"
+ },
+ "311": {
+  "id": "909047013",
+  "name": "stormyascent",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047013",
+  "num": "311"
+ },
+ "312": {
+  "id": "909047015",
+  "name": "rasengan",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047015",
+  "num": "312"
+ },
+ "313": {
+  "id": "909047017",
+  "name": "ninjasign",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047017",
+  "num": "313"
+ },
+ "314": {
+  "id": "909047018",
+  "name": "ninjarun",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047018",
+  "num": "314"
+ },
+ "315": {
+  "id": "909047019",
+  "name": "clone jutsu",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047019",
+  "num": "315"
+ },
+ "316": {
+  "id": "909048001",
+  "name": "to the rescue",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048001",
+  "num": "316"
+ },
+ "317": {
+  "id": "909048002",
+  "name": "midnight peruse",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048002",
+  "num": "317"
+ },
+ "318": {
+  "id": "909048003",
+  "name": "guitar groove",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048003",
+  "num": "318"
+ },
+ "319": {
+  "id": "909048004",
+  "name": "keyboard player",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048004",
+  "num": "319"
+ },
+ "320": {
+  "id": "909048005",
+  "name": "on drums",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048005",
+  "num": "320"
+ },
+ "321": {
+  "id": "909048006",
+  "name": "chac-chac",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048006",
+  "num": "321"
+ },
+ "322": {
+  "id": "909048007",
+  "name": "pillow fight",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048007",
+  "num": "322"
+ },
+ "323": {
+  "id": "909048009",
+  "name": "goofycamel",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909048009",
+  "num": "323"
+ },
+ "324": {
+  "id": "909048010",
+  "name": "hit a six!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048010",
+  "num": "324"
+ },
+ "325": {
+  "id": "909048011",
+  "name": "flag summon",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048011",
+  "num": "325"
+ },
+ "326": {
+  "id": "909048012",
+  "name": "swiftsteps",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048012",
+  "num": "326"
+ },
+ "327": {
+  "id": "909048013",
+  "name": "carnivalfunk",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048013",
+  "num": "327"
+ },
+ "328": {
+  "id": "909048014",
+  "name": "slurp slurp!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048014",
+  "num": "328"
+ },
+ "329": {
+  "id": "909048015",
+  "name": "sketching",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048015",
+  "num": "329"
+ },
+ "330": {
+  "id": "909048016",
+  "name": "half-time chilling",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048016",
+  "num": "330"
+ },
+ "331": {
+  "id": "909048018",
+  "name": "bailalorocky",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048018",
+  "num": "331"
+ },
+ "332": {
+  "id": "909048019",
+  "name": "emote_332",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909048019",
+  "num": "332"
+ },
+ "333": {
+  "id": "909048020",
+  "name": "emote_333",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909048020",
+  "num": "333"
+ },
+ "334": {
+  "id": "909048021",
+  "name": "emote_334",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909048021",
+  "num": "334"
+ },
+ "335": {
+  "id": "909050003",
+  "name": "finalbattle",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909050003",
+  "num": "335"
+ },
+ "336": {
+  "id": "909050004",
+  "name": "foreheadpoke",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050004",
+  "num": "336"
+ },
+ "337": {
+  "id": "909050005",
+  "name": "fire style: fireball jutsu",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050005",
+  "num": "337"
+ },
+ "338": {
+  "id": "909050006",
+  "name": "flying raijin jutsu",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050006",
+  "num": "338"
+ },
+ "339": {
+  "id": "909050008",
+  "name": "hammer slam",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050008",
+  "num": "339"
+ },
+ "340": {
+  "id": "909050010",
+  "name": "drum twirl",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050010",
+  "num": "340"
+ },
+ "341": {
+  "id": "909050011",
+  "name": "bunny action",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050011",
+  "num": "341"
+ },
+ "342": {
+  "id": "909050012",
+  "name": "broom swoosh",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050012",
+  "num": "342"
+ },
+ "343": {
+  "id": "909050013",
+  "name": "blade from heart",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050013",
+  "num": "343"
+ },
+ "344": {
+  "id": "909050016",
+  "name": "tacticalmoveout",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050016",
+  "num": "344"
+ },
+ "345": {
+  "id": "909050017",
+  "name": "bunny wiggle",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050017",
+  "num": "345"
+ },
+ "346": {
+  "id": "909050018",
+  "name": "flaming heart",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050018",
+  "num": "346"
+ },
+ "347": {
+  "id": "909050019",
+  "name": "rain or shine",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050019",
+  "num": "347"
+ },
+ "348": {
+  "id": "909050020",
+  "name": "sholay",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050020",
+  "num": "348"
+ },
+ "349": {
+  "id": "909050021",
+  "name": "peak points",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050021",
+  "num": "349"
+ },
+ "350": {
+  "id": "909051002",
+  "name": "dream",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909051002",
+  "num": "350"
+ },
+ "351": {
+  "id": "909051007",
+  "name": "c1",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051007",
+  "num": "351"
+ },
+ "352": {
+  "id": "909051009",
+  "name": "c2",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051009",
+  "num": "352"
+ },
+ "353": {
+  "id": "909051011",
+  "name": "c3",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051011",
+  "num": "353"
+ },
+ "354": {
+  "id": "909051017",
+  "name": "c4",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051017",
+  "num": "354"
+ },
+ "355": {
+  "id": "909051018",
+  "name": "c5",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051018",
+  "num": "355"
+ },
+ "356": {
+  "id": "909051019",
+  "name": "c6",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051019",
+  "num": "356"
+ },
+ "357": {
+  "id": "909051020",
+  "name": "c7",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909051020",
+  "num": "357"
+ },
+ "358": {
+  "id": "909052004",
+  "name": "c8",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052004",
+  "num": "358"
+ },
+ "359": {
+  "id": "909052002",
+  "name": "c9",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052002",
+  "num": "359"
+ },
+ "360": {
+  "id": "909052005",
+  "name": "c10",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052005",
+  "num": "360"
+ },
+ "361": {
+  "id": "909052007",
+  "name": "c11",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052007",
+  "num": "361"
+ },
+ "362": {
+  "id": "909052006",
+  "name": "c12",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052006",
+  "num": "362"
+ },
+ "363": {
+  "id": "909052001",
+  "name": "c13",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052001",
+  "num": "363"
+ },
+ "364": {
+  "id": "909052008",
+  "name": "c14",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052008",
+  "num": "364"
+ },
+ "365": {
+  "id": "909052012",
+  "name": "c15",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052012",
+  "num": "365"
+ },
+ "366": {
+  "id": "909052010",
+  "name": "c16",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052010",
+  "num": "366"
+ },
+ "367": {
+  "id": "909052011",
+  "name": "husky",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052011",
+  "num": "367"
+ },
+ "368": {
+  "id": "909052003",
+  "name": "marching",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052003",
+  "num": "368"
+ },
+ "369": {
+  "id": "909052009",
+  "name": "summoning",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052009",
+  "num": "369"
+ },
+ "370": {
+  "id": "909052013",
+  "name": "parafal",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052013",
+  "num": "370"
+ },
+ "371": {
+  "id": "909052014",
+  "name": "prime",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052014",
+  "num": "371"
+ },
+ "372": {
+  "id": "909052015",
+  "name": "p1",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909052015",
+  "num": "372"
+ },
+ "373": {
+  "id": "909052016",
+  "name": "p2",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909052016",
+  "num": "373"
+ },
+ "374": {
+  "id": "909049005",
+  "name": "p3",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049005",
+  "num": "374"
+ },
+ "375": {
+  "id": "909049006",
+  "name": "creation days",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049006",
+  "num": "375"
+ },
+ "376": {
+  "id": "909049007",
+  "name": "raining coins",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049007",
+  "num": "376"
+ },
+ "378": {
+  "id": "909049009",
+  "name": "infinite loops",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049009",
+  "num": "378"
+ },
+ "379": {
+  "id": "909049010",
+  "name": "p90 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049010",
+  "num": "379"
+ },
+ "380": {
+  "id": "909055013",
+  "name": "firefig showcase",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055013",
+  "num": "380"
+ },
+ "381": {
+  "id": "909055001",
+  "name": "alien x power",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055001",
+  "num": "381"
+ },
+ "382": {
+  "id": "909055005",
+  "name": "new3",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055005",
+  "num": "382"
+ },
+ "383": {
+  "id": "909055012",
+  "name": "beast pound",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055012",
+  "num": "383"
+ },
+ "384": {
+  "id": "909055002",
+  "name": "turkey balloon",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055002",
+  "num": "384"
+ },
+ "385": {
+  "id": "909055006",
+  "name": "cosmic vortex",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055006",
+  "num": "385"
+ },
+ "386": {
+  "id": "909055007",
+  "name": "cosmic powershot",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055007",
+  "num": "386"
+ },
+ "387": {
+  "id": "909055003",
+  "name": "lion dancing",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055003",
+  "num": "387"
+ },
+ "388": {
+  "id": "909055003",
+  "name": "lion dancing",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055003",
+  "num": "388"
+ },
+ "389": {
+  "id": "909049020",
+  "name": "new10",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049020",
+  "num": "389"
+ },
+ "390": {
+  "id": "909049021",
+  "name": "new11",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049021",
+  "num": "390"
+ },
+ "391": {
+  "id": "909050002",
+  "name": "reanimation jutsu",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050002",
+  "num": "391"
+ },
+ "393": {
+  "id": "909050004",
+  "name": "emote_393",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050004",
+  "num": "393"
+ },
+ "394": {
+  "id": "909050005",
+  "name": "fire style: fireball jutsu",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050005",
+  "num": "394"
+ },
+ "395": {
+  "id": "909050006",
+  "name": "flying raijin jutsu",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050006",
+  "num": "395"
+ },
+ "396": {
+  "id": "909050008",
+  "name": "hammer slam",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050008",
+  "num": "396"
+ },
+ "397": {
+  "id": "909050009",
+  "name": "the rings",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050009",
+  "num": "397"
+ },
+ "398": {
+  "id": "909050010",
+  "name": "drum twirl",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050010",
+  "num": "398"
+ },
+ "399": {
+  "id": "909050011",
+  "name": "bunny action",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050011",
+  "num": "399"
+ },
+ "400": {
+  "id": "909050012",
+  "name": "broom swoosh",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050012",
+  "num": "400"
+ },
+ "401": {
+  "id": "909050013",
+  "name": "blade from heart",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050013",
+  "num": "401"
+ },
+ "402": {
+  "id": "909050014",
+  "name": "emote_402",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050014",
+  "num": "402"
+ },
+ "403": {
+  "id": "909050015",
+  "name": "emote_403",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050015",
+  "num": "403"
+ },
+ "404": {
+  "id": "909050016",
+  "name": "emote_404",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050016",
+  "num": "404"
+ },
+ "405": {
+  "id": "909050017",
+  "name": "bunny wiggle",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050017",
+  "num": "405"
+ },
+ "406": {
+  "id": "909050018",
+  "name": "flaming heart",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050018",
+  "num": "406"
+ },
+ "407": {
+  "id": "909050019",
+  "name": "rain or shine",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050019",
+  "num": "407"
+ },
+ "408": {
+  "id": "909050020",
+  "name": "sholay",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050020",
+  "num": "408"
+ },
+ "409": {
+  "id": "909050021",
+  "name": "peak points",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909050021",
+  "num": "409"
+ },
+ "410": {
+  "id": "909046004",
+  "name": "emote_410",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909046004",
+  "num": "410"
+ },
+ "411": {
+  "id": "909046005",
+  "name": "emote_411",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909046005",
+  "num": "411"
+ },
+ "412": {
+  "id": "909047002",
+  "name": "aurora iridescence",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047002",
+  "num": "412"
+ },
+ "413": {
+  "id": "909047003",
+  "name": "emote_413",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909047003",
+  "num": "413"
+ },
+ "414": {
+  "id": "909048001",
+  "name": "to the rescue",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909048001",
+  "num": "414"
+ },
+ "415": {
+  "id": "909048009",
+  "name": "emote_415",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909048009",
+  "num": "415"
+ },
+ "416": {
+  "id": "909049008",
+  "name": "emote_416",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909049008",
+  "num": "416"
+ },
+ "417": {
+  "id": "909050003",
+  "name": "emote_417",
+  "category": "Classic",
+  "rarity": "",
+  "verified": false,
+  "icon": "909050003",
+  "num": "417"
+ },
+ "418": {
+  "id": "909052010",
+  "name": "emote_418",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052010",
+  "num": "418"
+ },
+ "419": {
+  "id": "909000029",
+  "name": "Party Dance",
+  "category": "Classic",
+  "rarity": "Common",
+  "verified": true,
+  "icon": "909000029",
+  "num": ""
+ },
+ "420": {
+  "id": "909000036",
+  "name": "top dj",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000036",
+  "num": ""
+ },
+ "421": {
+  "id": "909000055",
+  "name": "i'm rich!",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000055",
+  "num": ""
+ },
+ "422": {
+  "id": "909000064",
+  "name": "i'm saitama!",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000064",
+  "num": ""
+ },
+ "423": {
+  "id": "909000067",
+  "name": "obliteration",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000067",
+  "num": ""
+ },
+ "424": {
+  "id": "909000088",
+  "name": "win and chill",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000088",
+  "num": ""
+ },
+ "425": {
+  "id": "909000089",
+  "name": "hadouken",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000089",
+  "num": ""
+ },
+ "426": {
+  "id": "909000091",
+  "name": "big smash",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000091",
+  "num": ""
+ },
+ "427": {
+  "id": "909000092",
+  "name": "King Walk",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000092",
+  "num": ""
+ },
+ "428": {
+  "id": "909000093",
+  "name": "all in control",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000093",
+  "num": ""
+ },
+ "429": {
+  "id": "909000094",
+  "name": "debugging",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000094",
+  "num": ""
+ },
+ "430": {
+  "id": "909000095",
+  "name": "waggor wave",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000095",
+  "num": ""
+ },
+ "431": {
+  "id": "909000096",
+  "name": "crazy guitar",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000096",
+  "num": ""
+ },
+ "432": {
+  "id": "909000097",
+  "name": "Warrior Stance",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000097",
+  "num": ""
+ },
+ "433": {
+  "id": "909000099",
+  "name": "Victory Dance",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000099",
+  "num": ""
+ },
+ "434": {
+  "id": "909000100",
+  "name": "Ultimate Flex",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000100",
+  "num": ""
+ },
+ "435": {
+  "id": "909000101",
+  "name": "Power Move",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000101",
+  "num": ""
+ },
+ "436": {
+  "id": "909000102",
+  "name": "Star Pose",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000102",
+  "num": ""
+ },
+ "437": {
+  "id": "909000103",
+  "name": "Night Dance",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000103",
+  "num": ""
+ },
+ "438": {
+  "id": "909000104",
+  "name": "Storm Kick",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000104",
+  "num": ""
+ },
+ "439": {
+  "id": "909000105",
+  "name": "Ice Breaker",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000105",
+  "num": ""
+ },
+ "440": {
+  "id": "909000106",
+  "name": "Flame Walk",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000106",
+  "num": ""
+ },
+ "441": {
+  "id": "909000107",
+  "name": "Legend Rise",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000107",
+  "num": ""
+ },
+ "442": {
+  "id": "909000108",
+  "name": "Ocean Wave",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000108",
+  "num": ""
+ },
+ "443": {
+  "id": "909000109",
+  "name": "Wind Rush",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000109",
+  "num": ""
+ },
+ "444": {
+  "id": "909000110",
+  "name": "Earth Stomp",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000110",
+  "num": ""
+ },
+ "445": {
+  "id": "909000111",
+  "name": "Galaxy Spin",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000111",
+  "num": ""
+ },
+ "446": {
+  "id": "909000112",
+  "name": "Cosmic Dance",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000112",
+  "num": ""
+ },
+ "447": {
+  "id": "909000113",
+  "name": "Solar Flare",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000113",
+  "num": ""
+ },
+ "448": {
+  "id": "909000114",
+  "name": "Lunar Grace",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000114",
+  "num": ""
+ },
+ "449": {
+  "id": "909000115",
+  "name": "Nebula Flow",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000115",
+  "num": ""
+ },
+ "450": {
+  "id": "909000116",
+  "name": "Supernova",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000116",
+  "num": ""
+ },
+ "451": {
+  "id": "909000117",
+  "name": "Black Hole",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000117",
+  "num": ""
+ },
+ "452": {
+  "id": "909000118",
+  "name": "Meteor Strike",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000118",
+  "num": ""
+ },
+ "453": {
+  "id": "909000119",
+  "name": "Comet Trail",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000119",
+  "num": ""
+ },
+ "454": {
+  "id": "909000120",
+  "name": "Starlight",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000120",
+  "num": ""
+ },
+ "455": {
+  "id": "909000121",
+  "name": "dribble king",
+  "category": "Classic",
+  "rarity": "Artifact",
+  "verified": true,
+  "icon": "909000121",
+  "num": ""
+ },
+ "456": {
+  "id": "909000122",
+  "name": "Crystal Clear",
+  "category": "Classic",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000122",
+  "num": ""
+ },
+ "457": {
+  "id": "909000123",
+  "name": "mind it!",
+  "category": "Classic",
+  "rarity": "Mythic",
+  "verified": true,
+  "icon": "909000123",
+  "num": ""
+ },
+ "458": {
+  "id": "909000124",
+  "name": "golden combo",
+  "category": "Classic",
+  "rarity": "Rare",
+  "verified": true,
+  "icon": "909000124",
+  "num": ""
+ },
+ "459": {
+  "id": "909000125",
+  "name": "sick moves",
+  "category": "Hot",
+  "rarity": "Epic",
+  "verified": true,
+  "icon": "909000125",
+  "num": ""
+ },
+ "460": {
+  "id": "909033001",
+  "name": "m4a1 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033001",
+  "num": ""
+ },
+ "461": {
+  "id": "909033002",
+  "name": "mp5 max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909033002",
+  "num": ""
+ },
+ "462": {
+  "id": "909034006",
+  "name": "tease waggor",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909034006",
+  "num": ""
+ },
+ "463": {
+  "id": "909038006",
+  "name": "make some noise",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038006",
+  "num": ""
+ },
+ "464": {
+  "id": "909038008",
+  "name": "croco hooray",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909038008",
+  "num": ""
+ },
+ "465": {
+  "id": "909039005",
+  "name": "aching power",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909039005",
+  "num": ""
+ },
+ "466": {
+  "id": "909040003",
+  "name": "sonorous steps",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040003",
+  "num": ""
+ },
+ "467": {
+  "id": "909040004",
+  "name": "fishing for wisdom",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040004",
+  "num": ""
+ },
+ "468": {
+  "id": "909040005",
+  "name": "chromatic pop dance",
+  "category": "Hot",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040005",
+  "num": ""
+ },
+ "469": {
+  "id": "909040006",
+  "name": "chroma twist twist",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040006",
+  "num": ""
+ },
+ "470": {
+  "id": "909040009",
+  "name": "spider-sense",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040009",
+  "num": ""
+ },
+ "471": {
+  "id": "909040011",
+  "name": "play with thunderbolt",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909040011",
+  "num": ""
+ },
+ "472": {
+  "id": "909044015",
+  "name": "the final paradox",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909044015",
+  "num": ""
+ },
+ "473": {
+  "id": "909046013",
+  "name": "ffws flag flair",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046013",
+  "num": ""
+ },
+ "474": {
+  "id": "909046015",
+  "name": "isagi's spatial awareness",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046015",
+  "num": ""
+ },
+ "475": {
+  "id": "909046016",
+  "name": "nagi's trapping",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046016",
+  "num": ""
+ },
+ "476": {
+  "id": "909046017",
+  "name": "soaring up",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909046017",
+  "num": ""
+ },
+ "477": {
+  "id": "909047016",
+  "name": "emote 909047016",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909047016",
+  "num": ""
+ },
+ "478": {
+  "id": "909049003",
+  "name": "kick it up",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049003",
+  "num": ""
+ },
+ "479": {
+  "id": "909049011",
+  "name": "boxing machine",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049011",
+  "num": ""
+ },
+ "480": {
+  "id": "909049013",
+  "name": "comic barf",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049013",
+  "num": ""
+ },
+ "481": {
+  "id": "909049014",
+  "name": "emote 909049014",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049014",
+  "num": ""
+ },
+ "482": {
+  "id": "909049015",
+  "name": "emote 909049015",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049015",
+  "num": ""
+ },
+ "483": {
+  "id": "909049016",
+  "name": "spear spin",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049016",
+  "num": ""
+ },
+ "484": {
+  "id": "909049017",
+  "name": "flag wave",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049017",
+  "num": ""
+ },
+ "485": {
+  "id": "909049018",
+  "name": "disco dazzle",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049018",
+  "num": ""
+ },
+ "486": {
+  "id": "909049019",
+  "name": "emote 909049019",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909049019",
+  "num": ""
+ },
+ "487": {
+  "id": "909052019",
+  "name": "emote 909052019",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909052019",
+  "num": ""
+ },
+ "488": {
+  "id": "909053001",
+  "name": "victory trumpet",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053001",
+  "num": ""
+ },
+ "489": {
+  "id": "909053002",
+  "name": "eclipse creation",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053002",
+  "num": ""
+ },
+ "490": {
+  "id": "909053003",
+  "name": "power of eclipse",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053003",
+  "num": ""
+ },
+ "491": {
+  "id": "909053004",
+  "name": "undersea wriggle",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053004",
+  "num": ""
+ },
+ "492": {
+  "id": "909053005",
+  "name": "reverse penalty!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053005",
+  "num": ""
+ },
+ "493": {
+  "id": "909053006",
+  "name": "winning kick",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053006",
+  "num": ""
+ },
+ "494": {
+  "id": "909053007",
+  "name": "keepie uppie",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053007",
+  "num": ""
+ },
+ "495": {
+  "id": "909053008",
+  "name": "var review",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053008",
+  "num": ""
+ },
+ "496": {
+  "id": "909053009",
+  "name": "sweeten up",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053009",
+  "num": ""
+ },
+ "497": {
+  "id": "909053010",
+  "name": "sculpted stills",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053010",
+  "num": ""
+ },
+ "498": {
+  "id": "909053011",
+  "name": "multitasking",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053011",
+  "num": ""
+ },
+ "499": {
+  "id": "909053012",
+  "name": "emote 909053012",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909053012",
+  "num": ""
+ },
+ "500": {
+  "id": "909054001",
+  "name": "the champion is here!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054001",
+  "num": ""
+ },
+ "501": {
+  "id": "909054002",
+  "name": "mark of honor",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054002",
+  "num": ""
+ },
+ "502": {
+  "id": "909054003",
+  "name": "left right sway",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054003",
+  "num": ""
+ },
+ "503": {
+  "id": "909054004",
+  "name": "aug max",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054004",
+  "num": ""
+ },
+ "504": {
+  "id": "909054005",
+  "name": "anniversary parade",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054005",
+  "num": ""
+ },
+ "505": {
+  "id": "909054006",
+  "name": "celebration dance",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054006",
+  "num": ""
+ },
+ "506": {
+  "id": "909054007",
+  "name": "volcanic fury",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054007",
+  "num": ""
+ },
+ "507": {
+  "id": "909054008",
+  "name": "scarlet finish",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054008",
+  "num": ""
+ },
+ "508": {
+  "id": "909054009",
+  "name": "cotton all over",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054009",
+  "num": ""
+ },
+ "509": {
+  "id": "909054010",
+  "name": "keytar jam",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054010",
+  "num": ""
+ },
+ "510": {
+  "id": "909054011",
+  "name": "kitten accordion",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054011",
+  "num": ""
+ },
+ "511": {
+  "id": "909054012",
+  "name": "smooth jam",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054012",
+  "num": ""
+ },
+ "512": {
+  "id": "909054013",
+  "name": "drum jam",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054013",
+  "num": ""
+ },
+ "513": {
+  "id": "909054014",
+  "name": "trophy lift",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054014",
+  "num": ""
+ },
+ "514": {
+  "id": "909054015",
+  "name": "baa baa knit",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054015",
+  "num": ""
+ },
+ "515": {
+  "id": "909054016",
+  "name": "spotless",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054016",
+  "num": ""
+ },
+ "516": {
+  "id": "909054017",
+  "name": "heart swing",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054017",
+  "num": ""
+ },
+ "517": {
+  "id": "909054020",
+  "name": "anniversary parade",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909054020",
+  "num": ""
+ },
+ "518": {
+  "id": "909055004",
+  "name": "crawl out",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055004",
+  "num": ""
+ },
+ "519": {
+  "id": "909055008",
+  "name": "tornado push",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055008",
+  "num": ""
+ },
+ "520": {
+  "id": "909055009",
+  "name": "flame attack!",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055009",
+  "num": ""
+ },
+ "521": {
+  "id": "909055010",
+  "name": "silent sting",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055010",
+  "num": ""
+ },
+ "522": {
+  "id": "909055011",
+  "name": "strange power",
+  "category": "Classic",
+  "rarity": "",
+  "verified": true,
+  "icon": "909055011",
+  "num": ""
+ },
+ "523": {
+  "id": "909056002",
+  "name": "skate party",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056002",
+  "num": ""
+ },
+ "524": {
+  "id": "909056003",
+  "name": "star aurora",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056003",
+  "num": ""
+ },
+ "525": {
+  "id": "909056004",
+  "name": "star lamp",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056004",
+  "num": ""
+ },
+ "526": {
+  "id": "909056005",
+  "name": "decennium shot",
+  "category": "Evo",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056005",
+  "num": ""
+ },
+ "527": {
+  "id": "909056007",
+  "name": "in a rush",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056007",
+  "num": ""
+ },
+ "528": {
+  "id": "909056008",
+  "name": "heart dance",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056008",
+  "num": ""
+ },
+ "529": {
+  "id": "909056009",
+  "name": "bubble time",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056009",
+  "num": ""
+ },
+ "530": {
+  "id": "909056010",
+  "name": "bone beats",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056010",
+  "num": ""
+ },
+ "531": {
+  "id": "909056011",
+  "name": "show badge",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056011",
+  "num": ""
+ },
+ "532": {
+  "id": "909056012",
+  "name": "red pockets",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056012",
+  "num": ""
+ },
+ "533": {
+  "id": "909056013",
+  "name": "relaxing",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056013",
+  "num": ""
+ },
+ "534": {
+  "id": "909056014",
+  "name": "fist of confidence",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056014",
+  "num": ""
+ },
+ "535": {
+  "id": "909056015",
+  "name": "shield of honor",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056015",
+  "num": ""
+ },
+ "536": {
+  "id": "909056016",
+  "name": "boom boom",
+  "category": "Upcoming",
+  "rarity": "",
+  "verified": true,
+  "icon": "909056016",
+  "num": ""
+ }
+}

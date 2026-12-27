@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JIHAD EMOTE WEB — Premium Emote Sender</title>
+  <style>@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap');
+
+:root{
+  --bg:#04060d; --bg2:#080d1a;
+  --glass:rgba(13,19,33,.78); --glass-2:rgba(21,30,50,.68);
+  --line:rgba(255,255,255,.085); --line-hi:rgba(255,255,255,.16);
+  --text:#f3f6ff; --muted:#8f9dbb; --dim:#5b6886;
+  --orange:#ff7034; --red:#ff2f63; --cyan:#2ce8ff; --green:#2ef2a5;
+  --gold:#ffd166; --violet:#9a6bff;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--text);overflow-x:hidden;
+  font-family:'Rajdhani',system-ui,sans-serif;font-size:16px;
+  background:radial-gradient(ellipse 80% 50% at 50% -10%,#151f3a 0%,transparent 70%),
+             radial-gradient(ellipse 60% 40% at 100% 100%,#1a1229 0%,transparent 70%),
+             linear-gradient(180deg,var(--bg2),var(--bg) 55%,#03050b)}
+button,input,select{font-family:inherit}
+
+/* ── Ambient animated backdrop ────────────────────────── */
+#bgCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.ambient{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(95px);opacity:.34;animation:drift 24s ease-in-out infinite alternate}
+.orb.o1{width:540px;height:540px;top:-210px;left:-140px;background:radial-gradient(circle,#ff7034,transparent 68%)}
+.orb.o2{width:580px;height:580px;top:-170px;right:-180px;background:radial-gradient(circle,#2ce8ff,transparent 68%);animation-delay:-9s}
+.orb.o3{width:620px;height:620px;bottom:-300px;left:32%;background:radial-gradient(circle,#9a6bff,transparent 68%);animation-delay:-15s}
+@keyframes drift{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(65px,45px,0) scale(1.12)}100%{transform:translate3d(-50px,25px,0) scale(.94)}}
+.grid-overlay{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.36;
+  background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:54px 54px;mask-image:radial-gradient(ellipse at 50% 18%,#000 18%,transparent 78%)}
+.noise{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.16;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 20px 56px}
+
+/* ── Top Bar ───────────────────────────────────────────── */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;
+  border-bottom:1px solid var(--line);animation:fadeDown .7s var(--ease) both}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(140deg,var(--orange),var(--red));box-shadow:0 0 28px rgba(255,112,52,.4);
+  animation:floaty 4.4s ease-in-out infinite;position:relative}
+.brand-icon svg{width:22px;height:22px}
+.brand-icon::after{content:'';position:absolute;inset:-4px;border-radius:17px;border:1px solid rgba(255,112,52,.38);animation:ping 2.8s ease-out infinite}
+@keyframes floaty{50%{transform:translateY(-4px) rotate(-4deg)}}
+@keyframes ping{0%{transform:scale(.96);opacity:.85}100%{transform:scale(1.3);opacity:0}}
+.brand-text{font-family:'Orbitron',sans-serif;font-weight:900;font-size:19px;letter-spacing:1.4px;line-height:1}
+.brand-text span{background:linear-gradient(90deg,var(--orange),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand-text small{display:block;font-family:'Outfit',sans-serif;font-size:8.5px;font-weight:700;letter-spacing:3.4px;color:var(--muted);margin-top:3px}
+.nav-line{flex:1;height:1px;max-width:220px;margin-left:18px;background:linear-gradient(90deg,var(--line),transparent)}
+
+/* ── Hero ──────────────────────────────────────────────── */
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:52px 0 34px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding:38px 0 24px}.hero-stage{display:none}}
+.hero h1{font-family:'Orbitron',sans-serif;font-size:clamp(36px,6.6vw,66px);font-weight:900;letter-spacing:2.5px;
+  margin:0;line-height:1.04;
+  background:linear-gradient(100deg,#fff 0%,#ffd166 22%,var(--orange) 44%,var(--red) 62%,#fff 82%,#ffd166 100%);
+  background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shimmer 6s linear infinite,fadeUp .8s .08s var(--ease) both}
+.hero h1 em{font-style:normal;display:block;margin-top:6px}
+.hero h1::after{content:'';display:block;width:110px;height:3px;border-radius:99px;margin-top:20px;
+  background:linear-gradient(90deg,var(--orange),var(--gold),transparent);box-shadow:0 0 18px rgba(255,112,52,.5);
+  animation:lineGrow .9s .3s var(--ease) both}
+@keyframes lineGrow{from{width:0;opacity:0}to{width:110px;opacity:1}}
+@keyframes shimmer{to{background-position:220% center}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:none}}
+
+/* Hero stage — floating emote showcase */
+.hero-stage{position:relative;height:310px;display:grid;place-items:center;animation:fadeUp .9s .2s var(--ease) both}
+.stage-rings{position:absolute;inset:0;display:grid;place-items:center}
+.stage-rings span{position:absolute;border-radius:50%;border:1px solid rgba(44,232,255,.14);animation:ringSpin 18s linear infinite}
+.stage-rings span:nth-child(1){width:256px;height:256px;border-style:dashed}
+.stage-rings span:nth-child(2){width:194px;height:194px;border-color:rgba(255,112,52,.2);animation-direction:reverse}
+.stage-rings span:nth-child(3){width:132px;height:132px;border-color:rgba(154,107,255,.22);animation-duration:12s}
+@keyframes ringSpin{to{transform:rotate(360deg)}}
+.stage-core{position:relative;width:106px;height:106px;border-radius:27px;display:grid;place-items:center;
+  background:linear-gradient(145deg,rgba(255,112,52,.28),rgba(44,232,255,.18));
+  border:1px solid rgba(255,255,255,.22);box-shadow:0 0 52px rgba(255,112,52,.28),inset 0 1px 0 rgba(255,255,255,.25);
+  animation:coreFloat 4s ease-in-out infinite}
+.stage-core::after{content:'';position:absolute;inset:-10px;border-radius:33px;border:1px solid rgba(255,209,102,.2);animation:ping 3s ease-out infinite}
+.core-icon{width:78px;height:78px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.5))}
+@keyframes coreFloat{50%{transform:translateY(-8px) rotate(-3deg)}}
+.float-chip{position:absolute;display:flex;align-items:center;gap:8px;padding:7px 12px 7px 7px;border-radius:12px;
+  background:rgba(14,21,37,.9);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(12px);
+  box-shadow:0 12px 28px rgba(0,0,0,.4);font-family:'Outfit',sans-serif;font-size:11px;font-weight:700;letter-spacing:.3px;
+  animation:chipFloat 5s ease-in-out infinite}
+.float-chip img{width:32px;height:32px;object-fit:contain;border-radius:8px;background:rgba(255,255,255,.06)}
+.float-chip.f1{top:26px;right:8px;animation-delay:-.6s}
+.float-chip.f2{bottom:52px;left:2px;animation-delay:-2.2s}
+.float-chip.f3{bottom:16px;right:28px;animation-delay:-3.6s}
+@keyframes chipFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ── Cards & Layout ────────────────────────────────────── */
+.grid{display:grid;grid-template-columns:1.28fr .78fr;gap:20px;align-items:start}
+@media(max-width:920px){.grid{grid-template-columns:1fr}}
+.rail{display:flex;flex-direction:column;gap:18px}
+.card{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:22px;
+  backdrop-filter:blur(18px);box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden;
+  animation:fadeUp .75s var(--ease) both;transition:border-color .3s}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);opacity:.55}
+.card:hover{border-color:rgba(255,255,255,.15)}
+.console-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.ch-title{display:flex;align-items:center;gap:12px}
+.ch-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:19px;
+  background:linear-gradient(140deg,rgba(255,112,52,.24),rgba(255,47,99,.14));border:1px solid rgba(255,112,52,.35)}
+.ch-title h2,.card-head h2{font-family:'Orbitron',sans-serif;font-size:14px;letter-spacing:1.1px;margin:0;text-transform:uppercase}
+.ch-title small{display:block;font-family:'Outfit',sans-serif;font-size:11px;color:var(--muted);margin-top:2px}
+.card-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.card-head>span:first-child{font-size:18px}
+.card-head .badge{margin-left:auto}
+.badge{font-family:'Outfit',sans-serif;font-size:10px;font-weight:700;letter-spacing:.4px;padding:4px 10px;border-radius:999px;
+  background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+
+/* ── Section headers / fields ─────────────────────────── */
+.section-head{display:flex;align-items:center;gap:9px;margin:22px 0 12px;font-family:'Outfit',sans-serif;
+  font-size:10px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--cyan)}
+.section-head:first-of-type{margin-top:6px}
+.sh-icon{font-size:13px;opacity:.9}
+.section-head::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,rgba(44,232,255,.32),transparent)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:11px;font-weight:700;color:var(--muted);margin-bottom:7px;letter-spacing:1px;text-transform:uppercase}
+.field .hint{font-size:10px;letter-spacing:.2px;text-transform:none;color:var(--dim);font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.input-wrap{position:relative;display:flex;align-items:center;flex:1;min-width:0}
+.in-ico{position:absolute;left:13px;color:var(--dim);font-size:15px;pointer-events:none;z-index:1}
+input,select{width:100%;padding:12px 14px;border-radius:11px;outline:none;color:var(--text);
+  background:rgba(4,8,17,.78);border:1px solid rgba(255,255,255,.11);font-size:15px;font-weight:600;
+  transition:border-color .25s,box-shadow .25s,background .25s}
+.input-wrap input{padding-left:36px}
+input:focus,select:focus{border-color:rgba(255,112,52,.8);background:rgba(8,13,26,.94);
+  box-shadow:0 0 0 4px rgba(255,112,52,.11)}
+input::placeholder{color:#525f7b;font-weight:500}
+.extra-uids{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+@media(max-width:560px){.extra-uids{grid-template-columns:1fr}}
+.extra-uid-row{display:flex;gap:6px;animation:cardIn .3s var(--ease) both}
+.extra-uid-row input{padding:11px 13px}
+.rm-uid{border:1px solid rgba(255,47,99,.3);background:rgba(255,47,99,.08);color:#ff8fb0;border-radius:10px;
+  padding:0 12px;font-size:17px;font-weight:800;cursor:pointer;transition:.2s}
+.rm-uid:hover{background:rgba(255,47,99,.2)}
+.add-uid{margin-top:9px;background:none;border:0;color:var(--cyan);font-size:12px;font-weight:700;
+  letter-spacing:.4px;cursor:pointer;padding:3px 0;transition:.2s}
+.add-uid:hover{color:var(--gold)}
+.add-uid:disabled{opacity:.4;cursor:not-allowed}
+
+/* ── Buttons ───────────────────────────────────────────── */
+.btn{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:11px;padding:11px 16px;
+  background:rgba(255,255,255,.055);color:var(--text);font-weight:700;font-size:14px;cursor:pointer;
+  transition:transform .2s var(--ease),border-color .25s,background .25s,box-shadow .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.1)}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.btn-cyan{border-color:rgba(44,232,255,.35);color:var(--cyan);background:rgba(44,232,255,.09);padding:10px 15px}
+.btn-cyan:hover{box-shadow:0 8px 24px rgba(44,232,255,.18)}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.35);transform:scale(0);animation:ripple .6s linear;pointer-events:none}
+@keyframes ripple{to{transform:scale(3.5);opacity:0}}
+
+.action-bar{display:grid;grid-template-columns:140px 1fr;gap:12px;align-items:end;margin-top:18px}
+@media(max-width:560px){.action-bar{grid-template-columns:1fr}}
+.btn-send{width:100%;padding:17px;border:0;border-radius:13px;color:#fff;
+  font-family:'Orbitron',sans-serif;font-size:15px;font-weight:900;letter-spacing:1.6px;
+  background:linear-gradient(110deg,var(--orange),var(--red),#ff9147,var(--orange));background-size:220% auto;
+  box-shadow:0 12px 34px rgba(255,72,52,.42),inset 0 1px 0 rgba(255,255,255,.28);
+  animation:gradFlow 3.2s linear infinite,glowPulse 2.2s ease-in-out infinite;isolation:isolate}
+.btn-send::before{content:'';position:absolute;top:0;bottom:0;width:60px;left:-80px;z-index:2;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);transform:skewX(-22deg);
+  animation:sweep 2.8s ease-in-out infinite}
+.btn-glow{position:absolute;inset:0;z-index:-1;border-radius:inherit;
+  background:radial-gradient(circle at 50% 120%,rgba(255,209,102,.45),transparent 65%)}
+.btn-send:hover{transform:translateY(-3px) scale(1.01);box-shadow:0 16px 44px rgba(255,72,52,.58)}
+.btn-send:active{transform:translateY(0) scale(.99)}
+@keyframes gradFlow{to{background-position:220% center}}
+@keyframes glowPulse{50%{box-shadow:0 12px 48px rgba(255,72,52,.72),0 0 0 2px rgba(255,107,44,.15),inset 0 1px 0 rgba(255,255,255,.28)}}
+@keyframes sweep{0%,45%{left:-80px}80%,100%{left:125%}}
+.btn-send .spin{display:inline-block;width:17px;height:17px;border:2px solid rgba(255,255,255,.35);
+  border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-3px;margin-right:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* ── Emote picker ──────────────────────────────────────── */
+.selected-bar{display:flex;align-items:center;gap:12px;padding:11px 13px;border-radius:13px;
+  background:linear-gradient(100deg,rgba(255,112,52,.15),rgba(44,232,255,.06));
+  border:1px solid rgba(255,112,52,.34);margin-bottom:12px;font-size:14px;animation:fadeUp .4s var(--ease)}
+.selected-thumb{width:48px;height:48px;border-radius:11px;flex:none;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(circle,rgba(44,232,255,.18),rgba(255,112,52,.1));border:1px solid rgba(44,232,255,.3);font-size:20px}
+.selected-thumb img{width:100%;height:100%;object-fit:contain;padding:3px;animation:floaty 3s ease-in-out infinite}
+.selected-info{flex:1;min-width:0}
+.selected-info small{display:block;font-family:'Outfit',sans-serif;font-size:9px;font-weight:800;letter-spacing:1.5px;color:var(--orange)}
+#selectedText{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#selectedText strong{color:var(--gold);font-family:'Orbitron',sans-serif;font-size:13px}
+.link-btn{background:none;border:0;color:var(--cyan);cursor:pointer;font-weight:700;font-size:11px;letter-spacing:.5px;text-transform:uppercase}
+.link-btn:hover{color:var(--gold)}
+.tabs-mini{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.mini-tab{padding:6px 13px;border-radius:8px;font-family:'Outfit',sans-serif;font-size:11px;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);transition:.25s}
+.mini-tab:hover{color:var(--text);border-color:rgba(255,255,255,.24)}
+.mini-tab.active{color:var(--orange);border-color:rgba(255,112,52,.55);background:rgba(255,112,52,.13);box-shadow:0 0 16px rgba(255,112,52,.16)}
+.filter-row{display:flex;gap:8px;margin-bottom:9px}
+.filter-row select{width:150px;padding:12px;font-size:13px}
+.toggle-row{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer}
+.toggle-row input{width:15px;height:15px;accent-color:var(--orange);cursor:pointer}
+.toggle-row em{font-style:normal;color:var(--dim)}
+.emote-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:8px;
+  max-height:310px;overflow-y:auto;padding:6px 4px 4px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.2) transparent}
+.emote-grid::-webkit-scrollbar{width:5px}
+.emote-grid::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:6px}
+.emote-item{position:relative;text-align:left;padding:8px 9px 9px;border-radius:12px;cursor:pointer;
+  border:1px solid rgba(255,255,255,.085);background:rgba(255,255,255,.035);
+  animation:cardIn .35s var(--ease) both;transition:transform .22s var(--ease),border-color .22s,background .22s,box-shadow .22s}
+@keyframes cardIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+.emote-item:hover{transform:translateY(-4px);border-color:rgba(44,232,255,.55);background:rgba(44,232,255,.08);box-shadow:0 10px 22px rgba(0,0,0,.28)}
+.emote-item.active{border-color:var(--orange);background:linear-gradient(135deg,rgba(255,112,52,.24),rgba(255,47,99,.12));
+  box-shadow:0 0 22px rgba(255,112,52,.28);animation:selectedPop .35s var(--ease)}
+@keyframes selectedPop{50%{transform:scale(1.05)}}
+.emote-thumb{width:100%;height:70px;border-radius:9px;margin-bottom:7px;overflow:hidden;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 40%,rgba(44,232,255,.16),rgba(255,112,52,.08));border:1px solid rgba(255,255,255,.06);transition:.3s}
+.emote-thumb img{width:100%;height:100%;object-fit:contain;padding:5px;transition:transform .35s var(--ease),filter .35s;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.emote-item:hover .emote-thumb{box-shadow:inset 0 0 0 1px rgba(44,232,255,.25),0 0 24px rgba(44,232,255,.08)}
+.emote-item:hover .emote-thumb img{transform:scale(1.15) rotate(-3deg)}
+.emote-item .name{display:block;font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.emote-item .id{display:block;font-size:10px;color:var(--muted);font-family:ui-monospace,monospace;margin-top:2px}
+.emote-tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}
+.emote-tag{font-size:9px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:2px 5px;border-radius:5px;
+  background:rgba(255,255,255,.06);color:var(--muted)}
+.emote-tag.cat{background:rgba(44,232,255,.13);color:var(--cyan)}
+.emote-tag.rar.mythic{background:rgba(255,209,102,.15);color:var(--gold)}
+.emote-tag.rar.artifact{background:rgba(154,107,255,.18);color:#c9b0ff}
+.emote-tag.rar.epic{background:rgba(255,47,99,.15);color:#ff8fb0}
+.emote-tag.rar.rare{background:rgba(46,242,165,.13);color:var(--green)}
+.emote-item.unverified{opacity:.68;border-style:dashed}
+.emote-item.active::after{content:'✓';position:absolute;top:6px;right:7px;color:var(--gold);font-weight:900;font-size:12px;
+  background:rgba(5,7,14,.8);width:18px;height:18px;border-radius:50%;display:grid;place-items:center}
+
+/* ── Progress & Execution ──────────────────────────────── */
+.progress-track{height:4px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:14px;display:none}
+.progress-track.show{display:block}
+.progress-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--cyan),var(--green));
+  box-shadow:0 0 14px var(--cyan);transition:width .45s var(--ease)}
+.steps{list-style:none;padding:0;margin:0;position:relative}
+.steps::before{content:'';position:absolute;left:11px;top:14px;bottom:14px;width:1px;background:rgba(255,255,255,.1)}
+.steps li{position:relative;display:flex;gap:12px;padding:9px 0;animation:stepIn .4s var(--ease) both;font-size:14px}
+@keyframes stepIn{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.step-icon{position:relative;z-index:1;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;
+  font-size:12px;font-weight:900;flex:none;background:rgba(46,242,165,.16);color:var(--green);border:1px solid rgba(46,242,165,.45)}
+.step-icon.err{background:rgba(255,47,99,.16);color:#ff87aa;border-color:rgba(255,47,99,.45)}
+.step-detail{display:block;color:var(--muted);font-size:12px;margin-top:2px;word-break:break-word}
+.alert{padding:12px 14px;border-radius:12px;margin-bottom:14px;font-size:14px;font-weight:600;animation:fadeUp .35s var(--ease)}
+.alert.ok{background:rgba(46,242,165,.1);border:1px solid rgba(46,242,165,.32);color:var(--green)}
+.alert.err{background:rgba(255,47,99,.1);border:1px solid rgba(255,47,99,.32);color:#ff8fb0}
+.alert.info{background:rgba(44,232,255,.09);border:1px solid rgba(44,232,255,.28);color:var(--cyan)}
+
+/* ── History ───────────────────────────────────────────── */
+.muted{color:var(--muted)}.small{font-size:13px}
+.hist-row{padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.08);animation:stepIn .35s var(--ease) both}
+.hist-row:last-child{border-bottom:0}
+.hist-row b{color:var(--text)}
+.hist-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px}
+.hist-dot.ok{background:var(--green);box-shadow:0 0 8px var(--green)}
+.hist-dot.err{background:var(--red);box-shadow:0 0 8px var(--red)}
+.empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:26px 10px;text-align:center;color:var(--muted);font-size:13px}
+.empty i{font-style:normal;font-size:26px;opacity:.6}
+
+/* ── Toasts & footer ───────────────────────────────────── */
+#toasts{position:fixed;top:18px;right:18px;z-index:50;display:flex;flex-direction:column;gap:8px;max-width:min(360px,calc(100vw - 36px))}
+.toast{padding:12px 15px;border-radius:12px;background:rgba(16,23,40,.95);border:1px solid var(--line);
+  backdrop-filter:blur(14px);font-size:14px;font-weight:600;box-shadow:0 12px 34px rgba(0,0,0,.45);
+  animation:toastIn .4s var(--ease) both}
+.toast.ok{border-left:3px solid var(--green)}.toast.err{border-left:3px solid var(--red)}.toast.info{border-left:3px solid var(--cyan)}
+.toast.out{animation:toastOut .3s ease forwards}
+@keyframes toastIn{from{opacity:0;transform:translateX(40px) scale(.95)}to{opacity:1;transform:none}}
+@keyframes toastOut{to{opacity:0;transform:translateX(40px)}}
+.footer{text-align:center;color:var(--dim);font-family:'Outfit',sans-serif;font-size:12px;padding-top:30px;letter-spacing:.4px;
+  border-top:1px solid var(--line);margin-top:34px}
+.footer b{color:var(--gold);font-weight:700;letter-spacing:.6px}
+.footer span{display:block;margin-top:6px;font-size:11px;color:#44506b;letter-spacing:.8px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+<div class="ambient"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+<div class="grid-overlay"></div>
+<div class="noise"></div>
+<div id="toasts"></div>
+
+<div class="wrap">
+  <!-- ── Top Bar ────────────────────────────────────────── -->
+  <nav class="nav">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 4.8 13.2h5.6L9.8 22l9.4-11.6h-5.7L13.5 2Z" fill="currentColor"/></svg>
+      </div>
+      <div class="brand-text">JIHAD <span>EMOTE</span> WEB</div>
+    </div>
+  </nav>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>JIHAD <em>EMOTE WEB</em></h1>
+    </div>
+
+    <div class="hero-stage" aria-hidden="true">
+      <div class="stage-rings"><span></span><span></span><span></span></div>
+      <div class="stage-core">
+        <img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000063.png" alt="" class="core-icon">
+      </div>
+      <div class="float-chip f1"><img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000075.png" alt=""><span>Cobra Rising</span></div>
+      <div class="float-chip f2"><img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000068.png" alt=""><span>SCAR Max</span></div>
+      <div class="float-chip f3"><img src="https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/909000002.png" alt=""><span>LOL</span></div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <!-- ── Command Console ───────────────────────────────── -->
+    <div class="card console">
+      <div class="console-head">
+        <div class="ch-title"><span class="ch-icon">🎯</span><div><h2>Command Center</h2><small>Configure target squad &amp; select emote</small></div></div>
+        <span class="badge" id="emoteCount">loading…</span>
+      </div>
+
+      <div class="section-head"><span class="sh-icon">◎</span> TARGET SQUAD &amp; PLAYERS</div>
+      <div class="row">
+        <div class="field" style="margin:0">
+          <label for="teamCode">Team / Squad Code</label>
+          <div class="input-wrap"><span class="in-ico">⌗</span><input id="teamCode" placeholder="e.g. 1234567" autocomplete="off" required></div>
+        </div>
+        <div class="field" style="margin:0">
+          <label for="targetUid">Target UID <span class="hint">(comma diye 2–3 jon)</span></label>
+          <div class="input-wrap"><span class="in-ico">👤</span><input id="targetUid" placeholder="UID1, UID2, UID3" inputmode="numeric" required></div>
+        </div>
+      </div>
+      <div id="extraUids" class="extra-uids"></div>
+      <button type="button" class="add-uid" id="addUidBtn">+ Add another UID (max 5)</button>
+
+      <div class="section-head"><span class="sh-icon">✦</span> CHOOSE EMOTE · CATEGORY &amp; PUBLIC ICON</div>
+      <div class="selected-bar" id="selectedBar">
+        <div class="selected-thumb" id="selectedThumb">🎭</div>
+        <div class="selected-info"><small>SELECTED EMOTE</small><span id="selectedText">Kono emote select kora hoyeni</span></div>
+        <button type="button" class="link-btn" id="clearEmote">Clear</button>
+      </div>
+      <div class="tabs-mini" id="categoryTabs"></div>
+      <div class="filter-row">
+        <div class="input-wrap"><span class="in-ico">⌕</span><input id="emoteSearch" placeholder="Search emote name or ID…"></div>
+        <select id="raritySelect" aria-label="Rarity filter"><option value="All">All Rarity</option></select>
+      </div>
+      <label class="toggle-row"><input type="checkbox" id="verifiedOnly"> <span>Verified emotes only <em>(off = sob emote dekhabe)</em></span></label>
+      <div class="emote-grid" id="emoteGrid"></div>
+      <div class="row" id="customRow" style="display:none;margin-top:12px">
+        <div class="field" style="margin:0">
+          <label for="customEmote">Custom Emote ID (9090xxxxx)</label>
+          <div class="input-wrap"><span class="in-ico">#</span><input id="customEmote" placeholder="909000063" inputmode="numeric"></div>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <div class="field" style="margin:0">
+          <label for="repeats">Repeat / UID</label>
+          <input id="repeats" type="number" min="1" max="10" value="2">
+        </div>
+        <button type="button" class="btn btn-send" id="sendBtn"><span class="btn-glow"></span>⚡ SEND EMOTE</button>
+      </div>
+      <div class="progress-track" id="progressTrack"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <!-- ── Right Rail ────────────────────────────────────── -->
+    <div class="rail">
+      <div class="card" id="executionCard" style="display:none">
+        <div class="card-head"><span>📡</span><h2>Live Execution</h2><span class="badge" id="execDuration">—</span></div>
+        <div id="resultAlert"></div>
+        <ul class="steps" id="resultSteps"></ul>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><span>🕘</span><h2>Recent Jobs</h2><span class="badge" id="jobCount">0</span></div>
+        <div id="historyList"><div class="empty"><i>🗂️</i>Ekhono kono job nei।<br>Emote send korle ekhane history dekhabe।</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">© 2026 <b>JIHAD EMOTE WEB</b> — Copyright Jihad Hasan<span>ALL RIGHTS RESERVED</span></div>
+</div>
+<script>const $ = (id) => document.getElementById(id);
+let ALL_EMOTES = [];
+let CATS = ['All', 'Evo', 'Hot', 'Upcoming', 'Classic'];
+let RARITIES = ['All', 'Common', 'Rare', 'Epic', 'Mythic', 'Artifact'];
+let category = 'All';
+let selected = null;
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const IS_FILE = location.protocol === 'file:';
+const CDN = 'https://cdn.jsdelivr.net/gh/ShahGCreator/icon@main/PNG/{id}.png';
+const cdnUrl = (id) => CDN.replace('{id}', String(id));
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function fallbackThumb(e) {
+  const label = esc((e.name || '').slice(0, 12));
+  const id = esc((e.id || '').slice(-4));
+  return 'data:image/svg+xml,' + encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#233054"/><stop offset="1" stop-color="#101828"/></linearGradient></defs><rect width="120" height="120" rx="20" fill="url(#g)"/><text x="60" y="58" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="24" fill="#2ce8ff">${id}</text><text x="60" y="96" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffd166">${label}</text></svg>`
+  );
+}
+
+/* ── Standalone (file://) demo API using embedded catalog ── */
+const MOCK_CATALOG = [["0","909042007","100 gloo sculpture","Hot","",true],["1","909000063","ak max","Evo","Mythic",true],["2","909000068","scar max","Evo","Rare",true],["3","909000075","cobra rising","Evo","Artifact",true],["4","909040010","new m40 max","Evo","",true],["5","909000081","m10 max","Evo","Mythic",true],["6","909039011","new m10 max","Evo","",true],["7","909000085","xm8 max","Evo","Rare",true],["8","909000090","famasa max","Evo","Artifact",true],["9","909000098","ump max","Evo","Rare",true],["10","909035007","shotgun max","Evo","",true],["11","909037011","fist max","Evo","",true],["12","909041005","groza max","Evo","",true],["13","909050065","fireborn","Classic","",false],["14","909038010","thompson max","Evo","",true],["15","909038012","g18 max","Evo","",true],["16","909045001","parafal max","Evo","",true],["17","909049010","p90 max","Evo","",true],["18","909051003","m60 max","Evo","",true],["19","909035012","an94 max","Evo","",true],["20","909042008","wd picker max","Evo","",true],["21","909000020","Devil's Move","Classic","Epic",true],["22","909000023","Wiggle Walk","Classic","Common",true],["23","909000012","Push-up","Classic","Common",true],["24","909000015","Dragon Fist","Classic","Epic",true],["25","909000011","Mummy Dance","Classic","Rare",true],["26","909000006","Chicken","Classic","Rare",true],["27","909000008","Shoot Dance","Classic","Common",true],["28","909000017","Jaguar Dance","Classic","Mythic",true],["29","909000027","Glorious Spin","Classic","Epic",true],["30","909000005","Dab","Classic","Common",true],["31","909000021","Furious Slam","Classic","Rare",true],["32","909000002","lol","Classic","Common",true],["33","909000040","Break Dance","Classic","Rare",true],["34","909000024","Battle Dance","Classic","Epic",true],["35","909000025","High Five","Classic","Common",true],["36","909051012","bow","Classic","",false],["37","909051006","emote_37","Classic","",false],["38","909051008","emote_38","Classic","",false],["39","909051010","motorbike","Classic","",false],["40","909051005","emote_40","Classic","",false],["41","909051004","shower","Classic","",false],["42","909000010","flowers of love","Classic","Rare",true],["43","909000045","i heart you","Classic","Common",true],["44","909000048","Why? Oh Why?","Classic","Rare",true],["45","909033004","drop kick","Classic","",true],["46","909039001","festival celebration","Classic","",true],["47","909039006","earthly force","Classic","",true],["48","909040008","birth of justice","Classic","",true],["49","909039013","crimson tunes","Hot","",true],["50","909041006","dance puppet, dance!","Classic","",true],["51","909041015","basudara dance","Classic","",true],["52","909041003","beast breathing fifth fang: crazy cutting","Classic","",true],["53","909041001","thunder breathing first form: thunder flash","Classic","",true],["54","909041002","water breathing sixth form: whirlpool","Classic","",true],["55","909043009","speed summon","Classic","",true],["56","909044012","zombified","Classic","",true],["57","909045011","little foxy run","Classic","",true],["58","909045016","naatu naatu","Hot","",true],["59","909045017","champion's walk","Classic","",true],["60","909049012","open fire","Classic","",true],["61","909045010","a flower salute","Classic","",true],["62","909046009","magma quake","Classic","",true],["63","909048017","throw-in","Classic","",true],["64","909048008","targetpractice","Classic","",true],["65","909047007","love me, love me not","Classic","",true],["66","909047003","thousandyears","Classic","",false],["67","909047012","jkt48 no.1","Classic","",true],["68","909047010","matchcountdown","Classic","",true],["69","909047006","acceptance speech","Classic","",true],["70","909047004","flutter dash","Classic","",true],["71","909047001","i won't bow down","Classic","",true],["72","909051001","angelic","Classic","",false],["73","909050014","mapread","Classic","",true],["74","909033006","booyah sparks","Classic","",true],["75","909042012","lamborghini ride","Classic","",true],["76","909039012","fire beast tamer","Classic","",true],["77","909042001","stir-fry frostfire","Hot","",true],["78","909051016","emote_78","Classic","",false],["79","909050030","emote_79","Classic","",false],["80","909050029","emote_80","Classic","",false],["81","909050015","tomato","Classic","",true],["82","909049001","nailoong time!","Classic","",true],["83","909049004","slapandtwist","Classic","",true],["84","909050004","foreheadpoke","Classic","",true],["85","909049002","hand raise","Classic","",true],["86","909045015","floating meditation","Classic","",true],["87","909039004","scorpion friend","Classic","",true],["88","909041013","cs-ranked grandmaster emote","Classic","",true],["89","909036004","graffiti cameraman","Classic","",true],["90","909000014","ffwc throne","Classic","Artifact",true],["91","909000034","pirate's flag","Classic","Epic",true],["92","909000128","ruler's flag","Classic","Epic",true],["93","909000087","champion grab","Classic","Epic",true],["94","909000141","leap of fail","Classic","Epic",true],["95","909033005","sit down!","Classic","",true],["96","909037001","reindeer float","Classic","",true],["97","909046014","beat drop","Classic","",true],["98","909041009","feel the electricity","Classic","",true],["99","909000002","lol","Classic","Common",true],["100","909000001","Hello!","Classic","Common",true],["101","909000003","provoke","Classic","Common",true],["102","909000004","Applause","Classic","Common",true],["103","909000007","Arm Wave","Classic","Common",true],["104","909000009","Baby Shark","Classic","Epic",true],["105","909000013","Shuffling","Classic","Common",true],["106","909000016","Dangerous Game","Classic","Mythic",true],["107","909000018","Threaten","Classic","Common",true],["108","909000019","Shake With Me","Classic","Common",true],["109","909000021","Furious Slam","Classic","Rare",true],["110","909000022","Moon Flip","Classic","Epic",true],["111","909000023","Wiggle Walk","Classic","Common",true],["112","909000024","Battle Dance","Classic","Epic",true],["113","909000025","High Five","Classic","Common",true],["114","909000026","Shake It Up","Classic","Rare",true],["115","909000028","Crane Kick","Classic","Epic",true],["116","909000031","Jig Dance","Classic","Rare",true],["117","909000032","selfie","Classic","Common",true],["118","909000033","Soul Shaking","Classic","Rare",true],["119","909000035","healingdance","Classic","",true],["120","909000037","Death Glare","Classic","Epic",true],["121","909000038","power of money","Classic","Mythic",true],["122","909000039","eat my dust","Classic","Mythic",true],["123","909000040","Break Dance","Classic","Rare",true],["124","909000041","kongfu","Classic","Epic",true],["125","909000042","Bon Appetit","Classic","Rare",true],["126","909000043","Aim, Fire!","Classic","Epic",true],["127","909000044","The Swan","Classic","Rare",true],["128","909000046","tea time","Classic","Rare",true],["129","909000047","Bring It On!","Classic","Common",true],["130","909000049","Fancy Hands","Classic","Rare",true],["131","909000051","Shimmy","Classic","Rare",true],["132","909000052","doggie","Classic","Common",true],["133","909000053","Challenge On!","Classic","Epic",true],["134","909000054","Lasso","Classic","Rare",true],["135","909000056","make it rain","Classic","Artifact",true],["136","909000057","dust off","Classic","Rare",true],["137","909000058","captain booyah","Classic","Epic",true],["138","909000059","Let's Go!","Classic","Common",true],["139","909000060","booyah!","Classic","Epic",true],["140","909000061","bhangra","Classic","Rare",true],["141","909000062","piece of cake","Classic","Rare",true],["142","909000065","the victor","Classic","Epic",true],["143","909000066","sii!","Classic","Mythic",true],["144","909000069","top scorer","Classic","Epic",true],["145","909000070","triple kicks","Classic","Rare",true],["146","909000071","cobra dance","Hot","Mythic",true],["147","909000072","predator pulse","Classic","Epic",true],["148","909000073","ground punch","Classic","Epic",true],["149","909000074","the biker","Classic","Rare",true],["150","909000076","one-finger pushup","Classic","Rare",true],["151","909000077","stage time","Classic","Epic",true],["152","909000078","booyah! balloon","Classic","Rare",true],["153","909000079","more practice","Classic","Common",true],["154","909000080","ffws 2021","Classic","Artifact",true],["155","909000082","Good Game","Classic","Common",true],["156","909000083","The Wall","Classic","Epic",true],["157","909000084","Fearless Warrior","Classic","Epic",true],["158","909000086","mythos four","Classic","Mythic",true],["159","909000126","Sapphire Wave","Classic","Rare",true],["160","909000127","Topaz Thunder","Classic","Mythic",true],["161","909000129","money throw","Classic","Rare",true],["162","909000130","endless bullets","Classic","Epic",true],["163","909000131","Gold Rush","Classic","Mythic",true],["164","909000132","Silver Streak","Classic","Rare",true],["165","909000133","fire slam","Classic","Common",true],["166","909000134","heartbroken","Classic","Artifact",true],["167","909000135","rock paper scissors","Hot","Epic",true],["168","909000136","shattered reality","Classic","Rare",true],["169","909000137","halo of music","Hot","Epic",true],["170","909000138","burnt bbq","Classic","Mythic",true],["171","909000139","switching steps","Classic","Epic",true],["172","909000140","creed slay","Classic","Rare",true],["173","909000143","Pixel Perfect","Classic","Rare",true],["174","909000144","kungfu tigers","Classic","Epic",true],["175","909000145","possessed warrior","Classic","Rare",true],["176","909000150","System Shock","Classic","Mythic",true],["177","909033003","comeanddance","Classic","",true],["178","909033007","the ffws dance","Classic","",true],["179","909033008","easy peasy","Classic","",true],["180","909033009","winner throw","Classic","",true],["181","909033010","weight of victory","Classic","",true],["182","909034001","chronicle of the sword","Classic","",true],["183","909034002","the collapse","Classic","",true],["184","909034003","flaming groove","Hot","",true],["185","909034004","energetic","Classic","",true],["186","909034005","ridicule","Classic","",true],["187","909034007","great conductor","Classic","",true],["188","909034008","fake death","Classic","",true],["189","909034009","twerk","Classic","",true],["190","909034010","br-ranked heroic emote","Classic","",true],["191","909034011","br-ranked master emote","Classic","",true],["192","909034012","cs-ranked heroic emote","Classic","",true],["193","909034013","cs-ranked master emote","Classic","",true],["194","909034014","yes, i do","Classic","",true],["195","909035001","free money!","Classic","",true],["196","909035005","victorious eagle","Classic","",true],["197","909035006","flying saucer","Hot","",true],["198","909035008","bobble dance","Classic","",true],["199","909035009","weight training","Classic","",true],["200","909035010","beautiful love","Classic","",true],["201","909035011","groove moves","Classic","",true],["202","909035013","louder please","Classic","",true],["203","909035014","ninja stand","Classic","",true],["204","909035015","creator in action","Classic","",true],["205","909036001","ghost float","Classic","",true],["206","909036002","shiba surf","Classic","",true],["207","909036003","waiter walk","Classic","",true],["208","909036005","agile boxer","Classic","",true],["209","909036006","sunbathing","Classic","",true],["210","909036008","skateboard swag","Classic","",true],["211","909036009","phantom tamer","Classic","",true],["212","909036010","the signal","Classic","",true],["213","909036011","eternal descent","Classic","",true],["214","909036012","swaggy dance","Classic","",true],["215","909036014","admire","Classic","",true],["216","909037002","bamboo dance","Classic","",true],["217","909037003","dance of constellation","Hot","",true],["218","909037004","trophy grab","Classic","",true],["219","909037005","starry hands","Classic","",true],["220","909037006","yum","Classic","",true],["221","909037007","happy dancing","Classic","",true],["222","909037008","juggle","Classic","",true],["223","909037009","neon sign","Hot","",true],["224","909037010","beast tease","Classic","",true],["225","909037012","clap dance","Classic","",true],["226","909038001","the influencer","Classic","",true],["227","909038003","techno blast","Classic","",true],["228","909038004","be my valentine","Hot","",true],["229","909038005","angry walk","Classic","",true],["230","909038009","scorpio spin","Classic","",true],["231","909038011","shall we dance?","Classic","",true],["232","909038013","spin master","Classic","",true],["233","909039002","artistic musical dance","Classic","",true],["234","909039003","forward, backward","Classic","",true],["235","909039007","grenade magic","Classic","",true],["236","909039008","oh yeah!","Classic","",true],["237","909039009","grace on wheels","Classic","",true],["238","909039010","flex","Classic","",true],["239","909039014","swaggy v-steps","Classic","",true],["240","909040001","the chromatic finish","Classic","",true],["241","909040002","smash the feather","Classic","",true],["242","909040012","6th anniversary celebration","Classic","",true],["243","909040013","wisdom swing","Classic","",true],["244","909040014","emote_244","Classic","",false],["245","909041004","flying ink sword","Classic","",true],["246","909041007","high knees","Classic","",true],["247","909041008","bony fumes","Classic","",true],["248","909041010","whac-a-cotton","Classic","",true],["249","909041011","honorable mention emote","Classic","",true],["250","909041012","br-ranked grandmaster emote","Classic","",true],["251","909041014","monster clubbing","Hot","",true],["252","909042002","money rain","Classic","",true],["253","909042003","frostfire's calling","Classic","",true],["254","909042004","stomping foot","Classic","",true],["255","909042005","this way","Classic","",true],["256","909042006","excellent service","Classic","",true],["257","909042009","celebration schuss","Classic","",true],["258","909042011","dawn voyage emote","Classic","",true],["259","909042013","hello! frostfire style","Hot","",true],["260","909042016","hand grooves","Classic","",true],["261","909042017","free fire toiletman","Classic","",true],["262","909042018","kemusan","Classic","",true],["263","909043001","ribbit rider","Classic","",true],["264","909043002","inner self mastery","Classic","",true],["265","909043003","emperor's treasure machine","Classic","",true],["266","909043004","why so chaos?","Classic","",true],["267","909043005","huge feast","Classic","",true],["268","909043006","color burst","Classic","",true],["269","909043007","dragon swipe","Classic","",true],["270","909043008","samba","Classic","",true],["271","909043010","whatamatch","Classic","",false],["272","909043013","whatapair","Classic","",false],["273","909044001","byte mounting","Classic","",true],["274","909044002","the unicyclist","Classic","",true],["275","909044003","basket rafting","Classic","",true],["276","909044004","happy lamb shouldering","Classic","",true],["277","909044005","paradox of enlightenment","Classic","",true],["278","909044006","harmonious paradox","Hot","",true],["279","909044007","raise your thumb!","Classic","",true],["280","909044008","claphands","Classic","",true],["281","909044009","donedeal","Classic","",true],["282","909044010","starcatcher","Classic","",true],["283","909044011","paradoxwings","Classic","",true],["284","909044016","honk up!","Classic","",true],["285","909045001","parafal max","Evo","",true],["286","909045002","spring rocker","Classic","",true],["287","909045003","giddy up!","Classic","",true],["288","909045004","the goosy dance","Classic","",true],["289","909045005","captain victor","Classic","",true],["290","909045006","youknowimgood","Classic","",true],["291","909045007","stepstep","Classic","",true],["292","909045008","superyay","Classic","",true],["293","909045009","moonwalk","Classic","",true],["294","909045012","waggorsseesaw","Classic","",false],["295","909046001","aura boarder","Classic","",true],["296","909046002","who's the booyah champ!","Classic","",true],["297","909046003","controlled combustion","Classic","",true],["298","909046004","cheerstovictory","Classic","",false],["299","909046005","shoeshining","Classic","",false],["300","909046006","gunspinning","Classic","",true],["301","909046007","crowd pleaser","Classic","",true],["302","909046008","no sweat","Classic","",true],["303","909046010","max firepower","Classic","",true],["304","909046011","can't touch this","Classic","",true],["305","909046012","firestarter","Classic","",true],["306","909047002","aurora iridescence","Hot","",true],["307","909047005","slippery throne","Classic","",true],["308","909047008","scissor savvy","Classic","",true],["309","909047009","the thinker","Classic","",true],["310","909047011","hiptwists","Classic","",true],["311","909047013","stormyascent","Classic","",true],["312","909047015","rasengan","Classic","",true],["313","909047017","ninjasign","Classic","",true],["314","909047018","ninjarun","Classic","",true],["315","909047019","clone jutsu","Classic","",true],["316","909048001","to the rescue","Hot","",true],["317","909048002","midnight peruse","Classic","",true],["318","909048003","guitar groove","Classic","",true],["319","909048004","keyboard player","Classic","",true],["320","909048005","on drums","Classic","",true],["321","909048006","chac-chac","Classic","",true],["322","909048007","pillow fight","Classic","",true],["323","909048009","goofycamel","Classic","",false],["324","909048010","hit a six!","Classic","",true],["325","909048011","flag summon","Classic","",true],["326","909048012","swiftsteps","Classic","",true],["327","909048013","carnivalfunk","Classic","",true],["328","909048014","slurp slurp!","Classic","",true],["329","909048015","sketching","Classic","",true],["330","909048016","half-time chilling","Classic","",true],["331","909048018","bailalorocky","Classic","",true],["332","909048019","emote_332","Classic","",false],["333","909048020","emote_333","Classic","",false],["334","909048021","emote_334","Classic","",false],["335","909050003","finalbattle","Classic","",false],["336","909050004","foreheadpoke","Classic","",true],["337","909050005","fire style: fireball jutsu","Classic","",true],["338","909050006","flying raijin jutsu","Classic","",true],["339","909050008","hammer slam","Classic","",true],["340","909050010","drum twirl","Classic","",true],["341","909050011","bunny action","Classic","",true],["342","909050012","broom swoosh","Classic","",true],["343","909050013","blade from heart","Classic","",true],["344","909050016","tacticalmoveout","Classic","",true],["345","909050017","bunny wiggle","Classic","",true],["346","909050018","flaming heart","Classic","",true],["347","909050019","rain or shine","Classic","",true],["348","909050020","sholay","Classic","",true],["349","909050021","peak points","Classic","",true],["350","909051002","dream","Hot","",true],["351","909051007","c1","Classic","",false],["352","909051009","c2","Classic","",false],["353","909051011","c3","Classic","",false],["354","909051017","c4","Classic","",false],["355","909051018","c5","Classic","",false],["356","909051019","c6","Classic","",false],["357","909051020","c7","Classic","",false],["358","909052004","c8","Classic","",true],["359","909052002","c9","Classic","",true],["360","909052005","c10","Classic","",true],["361","909052007","c11","Classic","",true],["362","909052006","c12","Classic","",true],["363","909052001","c13","Classic","",true],["364","909052008","c14","Classic","",true],["365","909052012","c15","Classic","",true],["366","909052010","c16","Classic","",true],["367","909052011","husky","Classic","",true],["368","909052003","marching","Classic","",true],["369","909052009","summoning","Classic","",true],["370","909052013","parafal","Classic","",true],["371","909052014","prime","Hot","",true],["372","909052015","p1","Classic","",false],["373","909052016","p2","Classic","",false],["374","909049005","p3","Classic","",true],["375","909049006","creation days","Classic","",true],["376","909049007","raining coins","Hot","",true],["378","909049009","infinite loops","Classic","",true],["379","909049010","p90 max","Evo","",true],["380","909055013","firefig showcase","Classic","",true],["381","909055001","alien x power","Classic","",true],["382","909055005","new3","Classic","",true],["383","909055012","beast pound","Classic","",true],["384","909055002","turkey balloon","Classic","",true],["385","909055006","cosmic vortex","Classic","",true],["386","909055007","cosmic powershot","Evo","",true],["387","909055003","lion dancing","Classic","",true],["388","909055003","lion dancing","Classic","",true],["389","909049020","new10","Classic","",true],["390","909049021","new11","Classic","",true],["391","909050002","reanimation jutsu","Hot","",true],["393","909050004","emote_393","Classic","",true],["394","909050005","fire style: fireball jutsu","Classic","",true],["395","909050006","flying raijin jutsu","Classic","",true],["396","909050008","hammer slam","Classic","",true],["397","909050009","the rings","Hot","",true],["398","909050010","drum twirl","Classic","",true],["399","909050011","bunny action","Classic","",true],["400","909050012","broom swoosh","Classic","",true],["401","909050013","blade from heart","Classic","",true],["402","909050014","emote_402","Classic","",true],["403","909050015","emote_403","Classic","",true],["404","909050016","emote_404","Classic","",true],["405","909050017","bunny wiggle","Classic","",true],["406","909050018","flaming heart","Classic","",true],["407","909050019","rain or shine","Classic","",true],["408","909050020","sholay","Classic","",true],["409","909050021","peak points","Classic","",true],["410","909046004","emote_410","Classic","",false],["411","909046005","emote_411","Classic","",false],["412","909047002","aurora iridescence","Hot","",true],["413","909047003","emote_413","Classic","",false],["414","909048001","to the rescue","Hot","",true],["415","909048009","emote_415","Classic","",false],["416","909049008","emote_416","Classic","",false],["417","909050003","emote_417","Classic","",false],["418","909052010","emote_418","Classic","",true],["419","909000029","Party Dance","Classic","Common",true],["420","909000036","top dj","Classic","Epic",true],["421","909000055","i'm rich!","Classic","Mythic",true],["422","909000064","i'm saitama!","Classic","Artifact",true],["423","909000067","obliteration","Classic","Mythic",true],["424","909000088","win and chill","Classic","Rare",true],["425","909000089","hadouken","Classic","Mythic",true],["426","909000091","big smash","Classic","Epic",true],["427","909000092","King Walk","Classic","Mythic",true],["428","909000093","all in control","Classic","Epic",true],["429","909000094","debugging","Classic","Rare",true],["430","909000095","waggor wave","Classic","Artifact",true],["431","909000096","crazy guitar","Classic","Mythic",true],["432","909000097","Warrior Stance","Classic","Epic",true],["433","909000099","Victory Dance","Classic","Epic",true],["434","909000100","Ultimate Flex","Classic","Mythic",true],["435","909000101","Power Move","Classic","Epic",true],["436","909000102","Star Pose","Classic","Rare",true],["437","909000103","Night Dance","Classic","Epic",true],["438","909000104","Storm Kick","Classic","Mythic",true],["439","909000105","Ice Breaker","Classic","Epic",true],["440","909000106","Flame Walk","Classic","Rare",true],["441","909000107","Legend Rise","Classic","Artifact",true],["442","909000108","Ocean Wave","Classic","Epic",true],["443","909000109","Wind Rush","Classic","Rare",true],["444","909000110","Earth Stomp","Classic","Epic",true],["445","909000111","Galaxy Spin","Classic","Mythic",true],["446","909000112","Cosmic Dance","Classic","Artifact",true],["447","909000113","Solar Flare","Classic","Mythic",true],["448","909000114","Lunar Grace","Classic","Epic",true],["449","909000115","Nebula Flow","Classic","Rare",true],["450","909000116","Supernova","Classic","Artifact",true],["451","909000117","Black Hole","Classic","Mythic",true],["452","909000118","Meteor Strike","Classic","Epic",true],["453","909000119","Comet Trail","Classic","Rare",true],["454","909000120","Starlight","Classic","Epic",true],["455","909000121","dribble king","Classic","Artifact",true],["456","909000122","Crystal Clear","Classic","Epic",true],["457","909000123","mind it!","Classic","Mythic",true],["458","909000124","golden combo","Classic","Rare",true],["459","909000125","sick moves","Hot","Epic",true],["460","909033001","m4a1 max","Evo","",true],["461","909033002","mp5 max","Evo","",true],["462","909034006","tease waggor","Classic","",true],["463","909038006","make some noise","Classic","",true],["464","909038008","croco hooray","Classic","",true],["465","909039005","aching power","Classic","",true],["466","909040003","sonorous steps","Hot","",true],["467","909040004","fishing for wisdom","Classic","",true],["468","909040005","chromatic pop dance","Hot","",true],["469","909040006","chroma twist twist","Classic","",true],["470","909040009","spider-sense","Classic","",true],["471","909040011","play with thunderbolt","Classic","",true],["472","909044015","the final paradox","Classic","",true],["473","909046013","ffws flag flair","Classic","",true],["474","909046015","isagi's spatial awareness","Classic","",true],["475","909046016","nagi's trapping","Classic","",true],["476","909046017","soaring up","Classic","",true],["477","909047016","emote 909047016","Classic","",true],["478","909049003","kick it up","Classic","",true],["479","909049011","boxing machine","Classic","",true],["480","909049013","comic barf","Classic","",true],["481","909049014","emote 909049014","Classic","",true],["482","909049015","emote 909049015","Classic","",true],["483","909049016","spear spin","Classic","",true],["484","909049017","flag wave","Classic","",true],["485","909049018","disco dazzle","Classic","",true],["486","909049019","emote 909049019","Classic","",true],["487","909052019","emote 909052019","Classic","",true],["488","909053001","victory trumpet","Classic","",true],["489","909053002","eclipse creation","Classic","",true],["490","909053003","power of eclipse","Classic","",true],["491","909053004","undersea wriggle","Classic","",true],["492","909053005","reverse penalty!","Classic","",true],["493","909053006","winning kick","Classic","",true],["494","909053007","keepie uppie","Classic","",true],["495","909053008","var review","Classic","",true],["496","909053009","sweeten up","Classic","",true],["497","909053010","sculpted stills","Classic","",true],["498","909053011","multitasking","Classic","",true],["499","909053012","emote 909053012","Classic","",true],["500","909054001","the champion is here!","Classic","",true],["501","909054002","mark of honor","Classic","",true],["502","909054003","left right sway","Classic","",true],["503","909054004","aug max","Evo","",true],["504","909054005","anniversary parade","Classic","",true],["505","909054006","celebration dance","Classic","",true],["506","909054007","volcanic fury","Classic","",true],["507","909054008","scarlet finish","Classic","",true],["508","909054009","cotton all over","Classic","",true],["509","909054010","keytar jam","Classic","",true],["510","909054011","kitten accordion","Classic","",true],["511","909054012","smooth jam","Classic","",true],["512","909054013","drum jam","Classic","",true],["513","909054014","trophy lift","Classic","",true],["514","909054015","baa baa knit","Classic","",true],["515","909054016","spotless","Classic","",true],["516","909054017","heart swing","Classic","",true],["517","909054020","anniversary parade","Classic","",true],["518","909055004","crawl out","Classic","",true],["519","909055008","tornado push","Classic","",true],["520","909055009","flame attack!","Classic","",true],["521","909055010","silent sting","Classic","",true],["522","909055011","strange power","Classic","",true],["523","909056002","skate party","Upcoming","",true],["524","909056003","star aurora","Upcoming","",true],["525","909056004","star lamp","Upcoming","",true],["526","909056005","decennium shot","Evo","",true],["527","909056007","in a rush","Upcoming","",true],["528","909056008","heart dance","Upcoming","",true],["529","909056009","bubble time","Upcoming","",true],["530","909056010","bone beats","Upcoming","",true],["531","909056011","show badge","Upcoming","",true],["532","909056012","red pockets","Upcoming","",true],["533","909056013","relaxing","Upcoming","",true],["534","909056014","fist of confidence","Upcoming","",true],["535","909056015","shield of honor","Upcoming","",true],["536","909056016","boom boom","Upcoming","",true]];
+const MOCK_JOBS = [];
+async function mockApi(path, opts = {}) {
+  const url = new URL(path, 'http://local');
+  if (url.pathname === '/api/emotes') {
+    const q = (url.searchParams.get('q') || '').toLowerCase();
+    const cat = url.searchParams.get('category') || 'All';
+    const rar = url.searchParams.get('rarity') || 'All';
+    const verified = url.searchParams.get('verified') === '1';
+    const named = url.searchParams.get('named') === '1';
+    let list = MOCK_CATALOG.map(([num, id, name, category, rarity, ver]) => ({
+      num, id, name, named: !String(name).toLowerCase().startsWith('emote_'),
+      category, rarity, verified: !!ver, thumb: cdnUrl(id), icon_url: cdnUrl(id),
+    }));
+    if (verified) list = list.filter(x => x.verified);
+    if (named) list = list.filter(x => x.named);
+    if (cat !== 'All') list = list.filter(x => x.category === cat);
+    if (rar !== 'All') list = list.filter(x => x.rarity === rar);
+    if (q) list = list.filter(x => x.name.toLowerCase().includes(q) || x.id.includes(q) || x.num.includes(q));
+    return { ok: true, total: MOCK_CATALOG.length, count: list.length, categories: ['All', 'Evo', 'Hot', 'Upcoming', 'Classic'], rarities: ['All', 'Common', 'Rare', 'Epic', 'Mythic', 'Artifact'], emotes: list };
+  }
+  if (url.pathname === '/api/jobs') return { ok: true, jobs: MOCK_JOBS };
+  if (url.pathname === '/api/send') {
+    const req = JSON.parse(opts.body || '{}');
+    const uids = req.uids || [];
+    const pick = MOCK_CATALOG.find(x => x[1] === req.emote_id);
+    const job = {
+      ok: true, bot_uid: '1234567890', team_code: req.team_code,
+      target_uid: uids.join(','), target_uids: uids,
+      emote_id: req.emote_id, emote_name: pick ? pick[2] : 'Custom emote',
+      repeats: req.repeats, sent: uids.length * req.repeats, duration: 1.42,
+      time: new Date().toTimeString().slice(0, 8),
+      steps: [
+        { step: 'login', status: 'ok', detail: 'bot=1234567890 region=BD', at: new Date().toTimeString().slice(0, 8) },
+        { step: 'join', status: 'ok', detail: 'team_code=' + req.team_code + ' method=both', at: new Date().toTimeString().slice(0, 8) },
+        { step: 'emote', status: 'ok', detail: 'targets=' + uids.join(',') + ' emote=' + req.emote_id + ' times=' + (uids.length * req.repeats), at: new Date().toTimeString().slice(0, 8) },
+        { step: 'leave', status: 'ok', detail: 'left squad', at: new Date().toTimeString().slice(0, 8) },
+      ],
+    };
+    MOCK_JOBS.unshift(job);
+    return job;
+  }
+  return { ok: false, error: 'Demo mode' };
+}
+async function api(path, opts = {}) {
+  if (IS_FILE) return mockApi(path, opts);
+  const r = await fetch(path, opts);
+  return r.json();
+}
+
+/* ── Animated particle backdrop ─────────────────────────── */
+(function particles() {
+  if (REDUCED) return;
+  const cv = $('bgCanvas'), ctx = cv.getContext('2d');
+  let w = 0, h = 0, dots = [];
+  function resize() {
+    w = cv.width = innerWidth * devicePixelRatio;
+    h = cv.height = innerHeight * devicePixelRatio;
+    cv.style.width = innerWidth + 'px';
+    cv.style.height = innerHeight + 'px';
+    ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+    const count = Math.min(40, Math.max(16, Math.floor(innerWidth / 36)));
+    dots = Array.from({ length: count }, () => ({
+      x: Math.random() * innerWidth, y: Math.random() * innerHeight,
+      vx: (Math.random() - .5) * .28, vy: (Math.random() - .5) * .28,
+      r: Math.random() * 1.6 + .6, hue: Math.random() > .65 ? '44,232,255' : '255,112,52',
+    }));
+  }
+  addEventListener('resize', resize); resize();
+  function frame() {
+    if (!document.hidden) {
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      for (let i = 0; i < dots.length; i++) {
+        const d = dots[i];
+        d.x += d.vx; d.y += d.vy;
+        if (d.x < 0 || d.x > innerWidth) d.vx *= -1;
+        if (d.y < 0 || d.y > innerHeight) d.vy *= -1;
+        for (let j = i + 1; j < dots.length; j++) {
+          const o = dots[j], dist = Math.hypot(d.x - o.x, d.y - o.y);
+          if (dist < 140) {
+            ctx.strokeStyle = `rgba(120,160,220,${(1 - dist / 140) * .12})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(d.x, d.y); ctx.lineTo(o.x, o.y); ctx.stroke();
+          }
+        }
+        ctx.fillStyle = `rgba(${d.hue},.55)`;
+        ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  frame();
+})();
+
+/* ── Button ripple + toasts ─────────────────────────────── */
+document.addEventListener('pointerdown', (e) => {
+  const b = e.target.closest('.btn');
+  if (!b || REDUCED) return;
+  const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height);
+  const span = document.createElement('span');
+  span.className = 'ripple';
+  span.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
+  b.appendChild(span);
+  setTimeout(() => span.remove(), 620);
+});
+
+function toast(type, msg) {
+  const el = document.createElement('div');
+  el.className = 'toast ' + type;
+  el.textContent = msg;
+  $('toasts').appendChild(el);
+  setTimeout(() => { el.classList.add('out'); setTimeout(() => el.remove(), 320); }, 4200);
+}
+
+/* ── Emote catalog: categories, rarities, public thumbnails ── */
+function buildCategoryTabs() {
+  const box = $('categoryTabs');
+  box.innerHTML = '';
+  [...CATS, 'Custom ID'].forEach(c => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mini-tab' + (c === category ? ' active' : '');
+    b.dataset.cat = c;
+    b.textContent = c === 'All' ? 'All Categories' : c;
+    b.onclick = () => {
+      category = c;
+      box.querySelectorAll('.mini-tab').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const custom = c === 'Custom ID';
+      $('customRow').style.display = custom ? 'block' : 'none';
+      $('emoteGrid').style.display = custom ? 'none' : 'grid';
+      $('emoteSearch').disabled = custom;
+      $('raritySelect').disabled = custom;
+      $('verifiedOnly').disabled = custom;
+      if (custom) {
+        selected = null;
+        $('selectedThumb').textContent = '🎭';
+        $('selectedText').textContent = 'Custom emote ID likho (9090xxxxx)';
+        $('customEmote').focus();
+      } else renderGrid();
+    };
+    box.appendChild(b);
+  });
+}
+
+async function loadEmotes() {
+  let data;
+  try {
+    data = await api('/api/emotes');
+  } catch (e) {
+    toast('err', 'Emote catalog load fail hoyeche');
+    return;
+  }
+  ALL_EMOTES = data.emotes || [];
+  CATS = data.categories || CATS;
+  RARITIES = data.rarities || RARITIES;
+  const sel = $('raritySelect');
+  sel.innerHTML = RARITIES.map(r => `<option value="${esc(r)}">${r === 'All' ? 'All Rarity' : esc(r)}</option>`).join('');
+  const verified = ALL_EMOTES.filter(e => e.verified).length;
+  $('emoteCount').textContent = `${ALL_EMOTES.length} emotes · ${verified} verified`;
+  buildCategoryTabs();
+  renderGrid();
+}
+
+function visibleEmotes() {
+  const q = $('emoteSearch').value.trim().toLowerCase();
+  const rar = $('raritySelect').value;
+  const onlyVerified = $('verifiedOnly').checked;
+  let pool = ALL_EMOTES.slice();
+  if (onlyVerified) pool = pool.filter(e => e.verified);
+  if (category && category !== 'All') pool = pool.filter(e => e.category === category);
+  if (rar && rar !== 'All') pool = pool.filter(e => e.rarity === rar);
+  if (q) pool = pool.filter(e => (e.name || '').toLowerCase().includes(q) || String(e.id).includes(q) || String(e.num || '').includes(q));
+  pool.sort((a, b) => (b.verified === true) - (a.verified === true));
+  return pool.slice(0, 600);
+}
+
+function tagsHtml(e) {
+  let s = `<span class="emote-tag cat">${esc(e.category)}</span>`;
+  if (e.rarity) s += `<span class="emote-tag rar ${esc(e.rarity.toLowerCase())}">${esc(e.rarity)}</span>`;
+  if (!e.verified) s += '<span class="emote-tag">UNVERIFIED</span>';
+  return s;
+}
+
+function renderGrid() {
+  const list = visibleEmotes(), grid = $('emoteGrid');
+  grid.innerHTML = '';
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty" style="grid-column:1/-1"><i>🔎</i>Kono emote pai ni — filter change koro ba Custom ID use koro।</div>';
+    return;
+  }
+  const frag = document.createDocumentFragment();
+  list.forEach((e, idx) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'emote-item' + (!e.verified ? ' unverified' : '') + (selected && selected.id === e.id ? ' active' : '');
+    b.style.animationDelay = Math.min(idx, 18) * 16 + 'ms';
+    b.innerHTML =
+      `<div class="emote-thumb"><img src="${esc(e.thumb)}" alt="${esc(e.name)}" loading="lazy"></div>` +
+      `<span class="name">${esc(e.name)}</span>` +
+      `<span class="id">${e.num ? '#' + esc(e.num) + ' · ' : ''}${e.id}</span>` +
+      `<div class="emote-tags">${tagsHtml(e)}</div>`;
+    const img = b.querySelector('img');
+    img.onerror = () => { img.onerror = null; img.src = fallbackThumb(e); };
+    b.onclick = () => selectEmote(e);
+    frag.appendChild(b);
+  });
+  grid.appendChild(frag);
+}
+
+function selectEmote(e) {
+  selected = e;
+  $('selectedBar').style.animation = 'none';
+  void $('selectedBar').offsetWidth;
+  $('selectedBar').style.animation = '';
+  $('selectedThumb').innerHTML = `<img src="${esc(e.thumb)}" alt="${esc(e.name)}">`;
+  const ti = $('selectedThumb').querySelector('img');
+  ti.onerror = () => { ti.onerror = null; ti.src = fallbackThumb(e); };
+  $('selectedText').innerHTML = `SELECTED: <strong>${esc(e.name)}</strong> <span class="muted">· ${e.id} · ${esc(e.category)}${e.rarity ? ' · ' + esc(e.rarity) : ''}</span>`;
+  $('customEmote').value = '';
+  renderGrid();
+}
+$('emoteSearch').addEventListener('input', renderGrid);
+$('raritySelect').addEventListener('change', renderGrid);
+$('verifiedOnly').addEventListener('change', renderGrid);
+$('clearEmote').onclick = () => {
+  selected = null;
+  $('selectedThumb').textContent = '🎭';
+  $('selectedText').textContent = 'Kono emote select kora hoyeni';
+  $('customEmote').value = '';
+  renderGrid();
+};
+$('customEmote').addEventListener('input', () => {
+  const v = $('customEmote').value.trim();
+  if (v) {
+    selected = null;
+    $('selectedText').innerHTML = `CUSTOM ID: <strong>${esc(v)}</strong>`;
+    renderGrid();
+  }
+});
+
+/* ── Multiple target UIDs (2–3 players in same team) ────── */
+function collectUids() {
+  const inputs = [$('targetUid'), ...$('extraUids').querySelectorAll('input')];
+  const seen = new Set();
+  for (const inp of inputs) {
+    for (const part of inp.value.split(/[\s,;|]+/)) {
+      const v = part.trim();
+      if (/^\d{6,}$/.test(v)) seen.add(v);
+    }
+  }
+  return [...seen].slice(0, 5);
+}
+function syncAddUidButton() {
+  $('addUidBtn').disabled = collectUids().length >= 5 || $('extraUids').children.length >= 4;
+}
+$('targetUid').addEventListener('input', syncAddUidButton);
+$('addUidBtn').onclick = () => {
+  if ($('extraUids').children.length >= 4) return;
+  const wrap = document.createElement('div');
+  wrap.className = 'extra-uid-row';
+  wrap.innerHTML = `<input placeholder="Extra UID" inputmode="numeric" autocomplete="off"><button type="button" class="rm-uid" title="Remove">×</button>`;
+  const inp = wrap.querySelector('input');
+  inp.addEventListener('input', syncAddUidButton);
+  wrap.querySelector('.rm-uid').onclick = () => { wrap.remove(); syncAddUidButton(); };
+  $('extraUids').appendChild(wrap);
+  inp.focus();
+  syncAddUidButton();
+};
+
+/* ── Send Emote (random guest -> join -> multi-UID emote -> leave) ── */
+function renderSteps(steps) {
+  $('resultSteps').innerHTML = (steps || []).map((s, i) => `
+    <li style="animation-delay:${i * 90}ms">
+      <span class="step-icon ${s.status === 'ok' ? '' : 'err'}">${s.status === 'ok' ? '✓' : '✕'}</span>
+      <div><b>${esc(s.step)}</b> <span class="muted small">${esc(s.at || '')}</span>
+        ${s.detail ? `<span class="step-detail">${esc(s.detail)}</span>` : ''}
+      </div>
+    </li>`).join('');
+}
+
+$('sendBtn').onclick = async () => {
+  const team_code = $('teamCode').value.trim();
+  const uids = collectUids();
+  const custom = $('customEmote').value.trim();
+  const emote_id = custom || (selected ? selected.id : '');
+  const repeats = parseInt($('repeats').value || '2', 10);
+
+  if (!team_code) { toast('err', 'Team code daw'); $('teamCode').focus(); return; }
+  if (!uids.length) { toast('err', 'Sothik target UID daw (2–3 jon comma diye dite paro)'); $('targetUid').focus(); return; }
+  if (!emote_id) { toast('err', 'Emote select koro ba custom ID daw'); return; }
+
+  const btn = $('sendBtn');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spin"></span> BOT DEPLOYING…';
+  $('executionCard').style.display = 'block';
+  $('execDuration').textContent = 'running…';
+  $('resultAlert').innerHTML = '<div class="alert info">⏳ Random guest bot online → team join → emote → leave…</div>';
+  $('resultSteps').innerHTML = '';
+  $('progressTrack').classList.add('show');
+  $('progressFill').style.width = '14%';
+
+  const p1 = setTimeout(() => { $('progressFill').style.width = '48%'; }, 650);
+  const p2 = setTimeout(() => { $('progressFill').style.width = '82%'; }, 1500);
+
+  try {
+    const res = await api('/api/send', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ team_code, uids, emote_id, repeats }),
+    });
+    clearTimeout(p1); clearTimeout(p2);
+    $('progressFill').style.width = '100%';
+    setTimeout(() => $('progressTrack').classList.remove('show'), 900);
+    $('execDuration').textContent = res.ok ? `${res.duration}s` : 'failed';
+
+    if (res.ok) {
+      $('resultAlert').innerHTML = `<div class="alert ok">✅ COMPLETE · Bot <b>${esc(res.bot_uid)}</b> joined <b>${esc(res.team_code)}</b>, sent <b>${esc(res.emote_name || res.emote_id)}</b> ×${res.sent || repeats} to <b>${esc(res.target_uid)}</b>, then left.</div>`;
+      toast('ok', `✅ Emote sent to ${(res.target_uids || []).length} player(s)!`);
+    } else {
+      let msg = esc(res.error || 'Failed');
+      if (res.attempts && res.attempts.length) {
+        msg += `<div class="step-detail">${res.attempts.map(a => `${esc(a.uid)}: ${esc(a.error || a.status)}`).join(' · ')}</div>`;
+      }
+      $('resultAlert').innerHTML = `<div class="alert err">❌ ${msg}</div>`;
+      toast('err', res.error || 'Send failed');
+    }
+    renderSteps(res.steps || []);
+    loadHistory();
+  } catch (e) {
+    clearTimeout(p1); clearTimeout(p2);
+    $('progressTrack').classList.remove('show');
+    $('resultAlert').innerHTML = `<div class="alert err">❌ Server error: ${esc(e.message)}</div>`;
+    toast('err', 'Server error');
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '<span class="btn-glow"></span>⚡ SEND EMOTE';
+  }
+};
+
+/* ── History ────────────────────────────────────────────── */
+async function loadHistory() {
+  let res = { jobs: [] };
+  try { res = await api('/api/jobs'); } catch (e) {}
+  const jobs = res.jobs || [];
+  $('jobCount').textContent = jobs.length;
+  if (!jobs.length) {
+    $('historyList').innerHTML = '<div class="empty"><i>🗂️</i>Ekhono kono job nei।<br>Emote send korle ekhane history dekhabe।</div>';
+    return;
+  }
+  $('historyList').innerHTML = jobs.slice(0, 8).map((j, i) => `
+    <div class="hist-row" style="animation-delay:${i * 30}ms">
+      <i class="hist-dot ${j.ok ? 'ok' : 'err'}"></i>
+      <b>${esc(j.team_code)}</b> → ${esc(j.target_uid)}
+      <span class="muted">· ${esc(j.emote_id)} ×${j.repeats}</span>
+      <div class="muted" style="font-size:11px;margin-left:14px">${esc(j.time)}${j.bot_uid ? ' · bot ' + esc(j.bot_uid) : ''}${j.error ? ' · ' + esc(j.error) : ''}</div>
+    </div>`).join('');
+}
+
+loadEmotes();
+loadHistory();
+setInterval(loadHistory, 10000);
+</script>
+</body>
+</html>
